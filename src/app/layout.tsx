@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import FloatingContactButtons from "@/components/FloatingContactButtons";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
@@ -31,9 +32,10 @@ export default function RootLayout({
       >
         <div className="min-h-screen flex flex-col">
           <Navbar />
-          <main className="flex flex-1">{children}</main>
+          <main className="flex-1">{children}</main>
         </div>
         <Footer />
+        <FloatingContactButtons />
       </body>
     </html>
   );

@@ -47,12 +47,6 @@ function Navbar() {
     <nav className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white shadow-sm backdrop-blur-sm">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="flex h-16 items-center justify-center relative">
-          <div className="lg:hidden">
-            <span className="text-lg font-bold text-slate-800">
-              Turizm Danışmanlık
-            </span>
-          </div>
-
           <div className="hidden lg:flex items-center justify-center flex-1">
             <NavigationMenu viewport={false}>
               <NavigationMenuList>
@@ -253,7 +247,7 @@ function Navbar() {
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <List24Regular className="h-6 w-6" />
+                  <List24Regular />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-80">
