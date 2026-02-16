@@ -19,12 +19,13 @@ function Footer() {
           {/* Company Info */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold text-white mb-4">
-              OY Consult Danışmanlık
+              OY Consultant
             </h3>
             <p className="text-slate-400 leading-relaxed text-sm">
-              25 yıllık deneyimimizle yurt içi ve yurt dışı turlar, vize
-              işlemleri, otel rezervasyonları ve kurumsal organizasyonlarda
-              profesyonel hizmet sunuyoruz.
+              10 yılı aşkın deneyimimizle Turizm İşletme Belgesi, Gastronomi
+              Belgesi, Otel Ruhsatlandırma ve Marka Otel Danışmanlığı
+              süreçlerinde T.C. Bakanlıkları nezdinde profesyonel hizmet
+              sunuyoruz.
             </p>
             <div className="flex gap-3 pt-2">
               <a

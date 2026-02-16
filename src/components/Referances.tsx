@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback } from "react";
+import Image from "next/image";
 import {
   ArrowRight24Regular,
   Star24Filled,
@@ -12,49 +13,49 @@ import Autoplay from "embla-carousel-autoplay";
 
 // Referans firmaları
 const references = [
-  { id: 1, name: "ABC Holding" },
-  { id: 2, name: "XYZ Teknoloji" },
-  { id: 3, name: "DEF İnşaat Grup" },
-  { id: 4, name: "GHI Üniversitesi" },
-  { id: 5, name: "JKL Medikal" },
-  { id: 6, name: "MNO Otomotiv" },
-  { id: 7, name: "PQR Enerji" },
-  { id: 8, name: "STU Perakende" },
+  { id: 1, name: "Hilton Hotels", logo: "/hilton-logo.png" },
+  { id: 2, name: "Rixos Hotels", logo: "/rixos-logo.png" },
+  { id: 3, name: "Divan Hotels", logo: "/divan-logo.png" },
+  { id: 4, name: "Sheraton Hotels", logo: "/sheraton-logo.jpg" },
+  { id: 5, name: "Dedeman Hotels", logo: "/dedeman-logo.png" },
+  { id: 6, name: "Ramada Hotels", logo: "/ramada-logo.jpg" },
+  { id: 7, name: "Titanic Hotels", logo: "/titanic-hotel-logo.png" },
+  { id: 8, name: "Anemon Hotels", logo: "/anemon-logo.png" },
 ];
 
 // Google yorumları
 const reviews = [
   {
     id: 1,
-    author: "Mehmet Yılmaz",
+    author: "Serkan Vardar",
     rating: 5,
     date: "2 hafta önce",
-    text: "OY Consult ile çalıştığımız için çok şanslıyız. Kurumsal seyahat organizasyonlarımızı mükemmel bir şekilde yönetiyorlar. Profesyonel ekip, hızlı çözümler ve her zaman ulaşılabilir destek.",
-    avatar: "MY",
+    text: "Şirketimizin Almanya fuar katılımı ve vize süreçlerinde OY Consult ile çalıştık. Kurumsal seyahat planlaması konusundaki uzmanlıkları sayesinde tüm süreci sorunsuz atlattık. Profesyonel ve çözüm odaklı yaklaşımları için teşekkürler.",
+    avatar: "SV",
   },
   {
     id: 2,
-    author: "Ayşe Demir",
+    author: "Melis Gürsoy",
     rating: 5,
     date: "1 ay önce",
-    text: "Yurt dışı turumuz için OY Consult'u tercih ettik ve hiç pişman olmadık. Her detay düşünülmüş, organizasyon kusursuzdu. Kesinlikle tavsiye ediyorum!",
-    avatar: "AD",
+    text: "İtalya turu ve Schengen vizesi başvurumuz için tercih ettik. Evrak takibinden otel rezervasyonlarına kadar her detayla titizlikle ilgilendiler. Yurt dışı tatil planlarında güvenebileceğiniz tecrübeli bir ekip.",
+    avatar: "MG",
   },
   {
     id: 3,
-    author: "Can Öztürk",
+    author: "Koray Erkin",
     rating: 5,
     date: "3 hafta önce",
-    text: "25 yıllık tecrübeleri ile sektörün en iyilerinden. Vize işlemlerimizden otel rezervasyonlarına kadar her şeyi sorunsuz hallettiler. Güvenilir ve kaliteli hizmet.",
-    avatar: "CÖ",
+    text: "25 yıllık sektör tecrübeleri, sundukları hizmet kalitesinden belli oluyor. Hem uçak bileti temini hem de transfer hizmetlerinde çok hızlıydılar. Ailemle çıktığım Balkan turundan çok memnun kaldık.",
+    avatar: "KE",
   },
   {
     id: 4,
-    author: "Zeynep Kaya",
+    author: "Elif Soyer",
     rating: 5,
     date: "5 gün önce",
-    text: "Kurumsal organizasyonlarımız için vazgeçilmez iş ortağımız. Detaycı yaklaşımları ve çözüm odaklı ekipleri ile her zaman beklentilerimizin üzerinde hizmet alıyoruz.",
-    avatar: "ZK",
+    text: "Yurt içi ve yurt dışı kültür turlarında vazgeçilmez adresimiz. Özellikle rehberlik hizmetleri ve konaklama seçimleri harikaydı. Turizm danışmanlığı ve organizasyon konusunda beklentimizin çok üzerindeler.",
+    avatar: "ES",
   },
 ];
 
@@ -98,16 +99,22 @@ export default function References() {
                 key={reference.id}
                 className="group relative bg-white rounded-xl border border-slate-200 hover:border-blue-600 p-6 shadow-sm hover:shadow-md transition-all duration-300"
               >
-                <div className="flex flex-col items-center text-center gap-3">
-                  {/* Logo Placeholder - Yuvarlak */}
-                  <div className="relative w-20 h-20 rounded-full bg-slate-100 border-2 border-slate-200 group-hover:border-blue-600 flex items-center justify-center overflow-hidden transition-colors">
-                    <span className="text-xs text-slate-400 font-medium">
-                      Logo
-                    </span>
+                <div className="flex flex-col items-center text-center gap-2">
+                  {/* Logo */}
+                  <div className="relative w-24 h-24 flex items-center justify-center p-2">
+                    <Image
+                      src={reference.logo}
+                      alt={`${reference.name} Logo`}
+                      width={96}
+                      height={96}
+                      className={`object-contain max-w-full max-h-full ${
+                        reference.id === 5 ? "scale-150" : ""
+                      }`}
+                    />
                   </div>
                   {/* Company Name */}
-                  <h3 className="text-sm font-semibold text-slate-900 leading-tight">
-                    {reference.name}
+                  <h3 className="text-[10px] font-medium text-slate-500 leading-tight">
+                    &ldquo;{reference.name}&rdquo;
                   </h3>
                 </div>
               </div>
@@ -148,7 +155,7 @@ export default function References() {
                   </span>
                 </div>
                 <div className="ml-auto flex items-center gap-1">
-                  <span className="text-xl font-bold text-slate-900">4.9</span>
+                  <span className="text-xl font-bold text-slate-900">5.0</span>
                   <Star24Filled className="text-yellow-400 w-5 h-5" />
                 </div>
               </div>

@@ -21,24 +21,23 @@ type FAQItem = {
 const faqs: FAQItem[] = [
   {
     id: 1,
-    question:
-      "Schengen vizesi başvurusu için gerekli evraklar nelerdir ve süreç nasıl işler?",
+    question: "Turizm İşletme Belgesi almak için hangi belgeler gereklidir?",
     schemaAnswer:
-      "Schengen vizesi için temel evraklar; pasaport, biyometrik fotoğraf, seyahat sağlık sigortası ve finansal belgelerdir. OY Consult olarak dosyanızı eksiksiz hazırlayıp ret riskini minimize ediyoruz.",
+      "Turizm İşletme Belgesi için ticari sicil kaydı, tapu senedi, yapı kullanım izin belgesi, plan projeleri ve mimari projeler gereklidir. OY Consultant olarak tüm belgelendirme sürecini baştan sona yönetiyoruz.",
     answer: (
       <>
-        Schengen vizesi için temel evraklar; geçerli pasaport, biyometrik
-        fotoğraf, seyahat sağlık sigortası, ulaşım/konaklama rezervasyonları ve
-        finansal durumu gösteren belgelerdir. Evrakların eksik olması ret
-        sebebidir. <span className="font-semibold">OY Consult</span> olarak,
-        dosyanızı konsolosluk standartlarına göre titizlikle hazırlıyor ve ret
-        riskini en aza indiriyoruz.
+        Turizm İşletme Belgesi için ticari sicil kaydı, tapu senedi veya kira
+        sözleşmesi, yapı kullanım izin belgesi, yangın güvenlik raporu, mimari
+        projeler ve plan projeleri gereklidir.{" "}
+        <span className="font-semibold">OY Consultant</span> olarak, bu
+        belgelerin eksiksiz hazırlanması ve T.C. Kültür ve Turizm Bakanlığı'na
+        sunulmasını titizlikle yönetiyoruz.
         <br />
         <Link
-          href="/vize-hizmetleri"
+          href="/hizmetler"
           className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
         >
-          Vize danışmanlığı hizmetimiz hakkında detaylı bilgi alın →
+          Turizm İşletme Belgesi hizmetimiz hakkında detaylı bilgi alın →
         </Link>
       </>
     ),
@@ -46,105 +45,115 @@ const faqs: FAQItem[] = [
   {
     id: 2,
     question:
-      "Kurumsal MICE organizasyonu nedir ve şirketlere ne gibi avantajlar sağlar?",
+      "Otel ruhsatlandırma süreci ne kadar sürer ve hangi aşamalardan oluşur?",
     schemaAnswer:
-      "MICE; toplantı, teşvik gezileri, kongre ve fuar organizasyonlarını kapsar. OY Consult, şirketinizin bütçe politikalarına uygun çözümlerle operasyonel yükü üzerinizden alır.",
+      "Otel ruhsatlandırma süreci ortalama 3-6 ay sürer ve mimari proje onayı, yapı kullanım izni ve işletme belgesi aşamalarından oluşur. OY Consultant ile süreç hızlanır ve sorunsuz ilerler.",
     answer: (
       <>
-        MICE (Meetings, Incentives, Conferences, Exhibitions); şirket içi bayi
-        toplantıları, yurt dışı fuar gezileri ve lansman organizasyonlarını
-        kapsar. Profesyonel bir acente ile çalışmak, bütçe kontrolü ve
-        operasyonel kusursuzluk sağlar. Şirketinizin hedeflerine uygun
-        çözümlerimizle tüm planlama yükünü üzerinizden alıyoruz.
+        Otel ruhsatlandırma süreci, projenin büyüklüğüne göre 3-6 ay arasında
+        değişir. Mimari projelerin Bakanlık onayı, imar durumu kontrolü, yapı
+        kullanım izni ve son olarak Turizm İşletme Belgesi alınması gerekir.
+        <span className="font-semibold"> OY Consultant</span> olarak, tüm bu
+        aşamaları eş zamanlı yöneterek süreci hızlandırıyor ve olası gecikmeleri
+        önlüyoruz.
         <br />
         <Link
-          href="/kurumsal"
+          href="/hakkimizda"
           className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
         >
-          Kurumsal seyahat çözümlerimizi inceleyin →
+          Deneyimimiz ve çalışma sürecimiz hakkında bilgi alın →
         </Link>
       </>
     ),
   },
   {
     id: 3,
-    question:
-      "Yurt dışı turlarında 'kişiye özel' (tailor-made) ile 'paket tur' farkı nedir?",
+    question: "Gastronomi Belgesi başvurusu için şartlar nelerdir?",
     schemaAnswer:
-      "Paket turlar sabit programlıdır. Kişiye özel turlar ise tarih, bütçe ve ilgi alanlarınıza göre OY Consult tarafından size özel tasarlanır.",
+      "Gastronomi Belgesi için restoran veya kafelerin gıda sektörü belgeleri, sağlık raporları ve işletme ruhsatı gereklidir. OY Consultant ile başvuru süreci profesyonelce yönetilir.",
     answer: (
       <>
-        Paket turlar, belirli tarihlerde kalabalık gruplar halinde yapılır.
-        Kişiye özel (tailor-made) turlar ise tamamen sizin istediğiniz
-        tarihlere, ilgi alanlarınıza ve bütçenize göre sıfırdan tasarlanır.
-        Özgürce gezmek ama profesyonel destek almak istiyorsanız kişiye özel
-        planlama en doğrusudur.
+        Gastronomi Belgesi başvurusu için işletmenizin gıda üretim belgesi,
+        sağlık raporu, işletme ruhsatı ve menü içeriği gibi belgelerin hazır
+        olması gerekir. Ayrıca T.C. Kültür ve Turizm Bakanlığı'nın belirlediği
+        standartlara uygun fiziki koşulların sağlanması şarttır. Biz tüm süreci
+        koordine ederek başvurunuzun hızlı ve sorunsuz sonuçlanmasını
+        sağlıyoruz.
         <br />
         <Link
           href="/iletisim"
           className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
         >
-          Size özel rota oluşturmamız için iletişime geçin →
+          Gastronomi Belgesi başvurunuz için iletişime geçin →
         </Link>
       </>
     ),
   },
   {
     id: 4,
-    question: "Vize reddi durumunda ne yapılmalı, itiraz süreci nasıl işler?",
+    question: "Marka Otel danışmanlığı nedir ve neden önemlidir?",
     schemaAnswer:
-      "Vize reddi alındığında itiraz hakkınız bulunur. OY Consult uzman ekibi ret gerekçelerini analiz ederek dosyanızı güçlendirir ve doğru stratejiyi belirler.",
+      "Marka Otel danışmanlığı, otel işletmelerinin ulusal standartlara uygun tasarlanması ve pazarlanması sürecidir. OY Consultant ile oteller rekabet avantajı kazanır ve daha fazla müşteriye ulaşır.",
     answer: (
       <>
-        Vize reddi alındığında, ret mektubundaki maddeye göre itiraz
-        (remonstrasyon) hakkınız bulunur. Ancak aynı hatalarla tekrar başvurmak
-        kalıcı redde yol açabilir. OY Consult uzman ekibi, ret gerekçelerini
-        inceleyerek dosyanızı güçlendirir ve yeni başvurunuzu en doğru
-        stratejiyle yapmanıza yardımcı olur.
+        Marka Otel danışmanlığı, otellerin kurumsal kimlik oluşturması, ulusal
+        ve uluslararası standartlara uygun hizmet vermesi ve piyasada
+        tanınabilir bir marka haline gelmesi sürecidir. Bu süreç, misafir
+        deneyimini iyileştirirken pazarlama değerinizi de artırır.{" "}
+        <span className="font-semibold">OY Consultant</span>
+        ekibi, konsept geliştirmeden belgelendirmeye kadar tüm adımlarda
+        yanınızdadır.
+        <br />
+        <Link
+          href="/hizmetler"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          Marka Otel danışmanlığı hakkında daha fazla bilgi edinin →
+        </Link>
       </>
     ),
   },
   {
     id: 5,
-    question: "Seyahat sağlık sigortası zorunlu mudur, neleri kapsar?",
+    question: "Bakanlık takip hizmetleriniz neleri kapsar?",
     schemaAnswer:
-      "Schengen ülkeleri başta olmak üzere çoğu ülke için 30.000 Euro teminatlı sigorta zorunludur. Hastalık, kaza ve bagaj kaybını kapsar.",
+      "Bakanlık takip hizmetleri, T.C. Kültür ve Turizm Bakanlığı ile T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'ndaki tüm başvuru ve onay süreçlerini kapsar. OY Consultant tüm evrak ve takip işlemlerini yürütür.",
     answer: (
       <>
-        Özellikle Schengen ülkeleri ve birçok yurt dışı destinasyonunda seyahat
-        sağlık sigortası (minimum 30.000 Euro teminatlı) vize başvurusu için
-        zorunludur. Sigorta; hastalık, kaza, bagaj kaybı ve seyahat iptali gibi
-        riskleri kapsar. Poliçenizi OY Consult üzerinden dakikalar içinde
-        oluşturabilirsiniz.
+        Bakanlık takip hizmetlerimiz; belge başvuruları, mimari proje onayları,
+        imar durumu sorgulama, yapı kullanım izni, yangın raporu takibi ve
+        Turizm İşletme Belgesi süreçlerini kapsar. İki Bakanlık nezdindeki tüm
+        resmi yazışma ve ziyaretleri sizin adınıza gerçekleştiriyoruz. Bu sayede
+        zaman kaybetmeden işletmenizi açabilirsiniz.
+        <br />
+        <Link
+          href="/iletisim"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          Bakanlık takip hizmetimizden faydalanmak için bize ulaşın →
+        </Link>
       </>
     ),
   },
   {
     id: 6,
-    question: "Neden bireysel başvuru yerine OY Consult ile çalışmalıyım?",
+    question: "Mimari projelendirme hizmetiniz neleri içerir?",
     schemaAnswer:
-      "Bireysel başvurulardaki hatalar ret almanıza neden olabilir. Biz güncel mevzuata hakim uzmanlarımızla süreci yönetir, size zaman ve güven kazandırırız.",
+      "Mimari projelendirme hizmetimiz, turizm tesisleri için Bakanlık standartlarına uygun proje hazırlama, onaylama ve revize süreçlerini içerir. OY Consultant deneyimli mimarlık ekibiyle çalışır.",
     answer: (
       <>
-        Bireysel başvurularda yapılan basit evrak hataları veya yanlış beyanlar,
-        vize reddine ve maddi kayıplara yol açabilir. OY Consult olarak biz,
-        güncel konsolosluk mevzuatlarına hakim uzmanlarımızla riskleri analiz
-        eder, dosyanızı eksiksiz hazırlar ve süreci sizin adınıza yönetiriz.
-        Size sadece bavulunuzu hazırlamak kalır.
-      </>
-    ),
-  },
-  {
-    id: 7,
-    question: "Acil durumlarda veya seyahat sırasında size ulaşabilir miyim?",
-    schemaAnswer:
-      "Evet, OY Consult olarak seyahatiniz boyunca karşılaşabileceğiniz her türlü sorunda 7/24 hizmet veren destek hattımızla yanınızdayız.",
-    answer: (
-      <>
-        Kesinlikle. Turizm danışmanlığını sadece satış süreci olarak görmüyoruz.
-        Seyahatiniz boyunca karşılaşabileceğiniz rötar, bagaj kaybı veya acil
-        sağlık sorunlarında 7/24 hizmet veren destek hattımızla yanınızdayız.
-        Dünyanın neresinde olursanız olun, OY Consult güvencesi sizinle gelir.
+        Mimari projelendirme hizmetimiz, turizm tesislerinizin T.C. Kültür ve
+        Turizm Bakanlığı standartlarına uygun olarak tasarlanmasını,
+        çizimlerinin yapılmasını ve onay süreçlerinin yönetilmesini içerir. Oda
+        düzenlerinden ortak alan planlamasına, yangın güvenliği standartlarından
+        engelli erişimine kadar her detayı kontrol ediyoruz.
+        <br />
+        <Link
+          href="/hakkimizda"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          Mimari projelendirme sürecimiz hakkında bilgi alın →
+        </Link>
       </>
     ),
   },
@@ -184,15 +193,14 @@ export default function FavQ() {
           <div className="text-center mb-12 md:mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold bg-blue-600/10 text-blue-700 uppercase tracking-wide mb-4 border border-blue-100">
               <QuestionCircle24Regular className="w-4 h-4" />
-              Seyahat Rehberi & SSS
+              Belgelendirme Rehberi & SSS
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-4">
-              Aklınızdaki Soruları{" "}
-              <span className="text-blue-600">Cevaplıyoruz</span>
+              Sıkça Sorulan <span className="text-blue-600">Sorular</span>
             </h2>
             <p className="text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto">
-              Vize süreçlerinden kurumsal organizasyonlara kadar seyahat dünyası
-              hakkında en çok merak edilenleri uzmanlarımız yanıtladı.
+              Turizm İşletme Belgesi, Gastronomi Belgesi ve otel ruhsatlandırma
+              süreçleri hakkında en çok merak edilenleri uzmanlarımız yanıtladı.
             </p>
           </div>
 

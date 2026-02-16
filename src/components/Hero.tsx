@@ -1,11 +1,9 @@
 "use client";
 
-import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
-  Sparkle24Regular,
   Call24Regular,
   ArrowRight24Regular,
   Checkmark24Regular,
@@ -19,23 +17,18 @@ function Hero() {
       <div className="container mx-auto px-4 lg:px-8 py-12 md:py-16 lg:py-20 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <div className="space-y-6 lg:space-y-8 text-center lg:text-left order-1">
-            <div className="inline-flex items-center gap-2 px-6 py-3 bg-blue-100 text-blue-700 rounded-full text-sm font-medium shadow-sm">
-             
-              <span className="text-2xl">OY Consult Danışmanlık</span>
-            </div>
-
             <div className="space-y-4">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight">
-                Hayalinizdeki Seyahati
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
+                Turizmde Belgelendirme ve
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-emerald-600">
-                  Birlikte Planlayalım
+                  Ruhsat Süreçlerinde Yanınızdayız
                 </span>
               </h1>
 
               <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Yurt içi ve yurt dışı turlardan vize işlemlerine, otel
-                rezervasyonlarından kurumsal organizasyonlara kadar tüm
-                ihtiyaçlarınız için uzman ekibimizle yanınızdayız.
+                Turizm İşletme Belgesi, Gastronomi Belgesi ve Otel
+                Ruhsatlandırma süreçlerinde T.C. Bakanlıkları nezdinde
+                profesyonel takip ve danışmanlık hizmeti sunuyoruz.
               </p>
             </div>
 
@@ -45,34 +38,32 @@ function Hero() {
                   <div className="flex-shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Checkmark24Regular className="h-4 w-4 text-emerald-600" />
                   </div>
-                  <span className="font-medium">25+ Yıllık Deneyim</span>
+                  <span className="font-medium">10+ Yıl Deneyim</span>
                 </li>
                 <li className="flex items-center gap-3 text-slate-700">
                   <div className="flex-shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Checkmark24Regular className="h-4 w-4 text-emerald-600" />
                   </div>
                   <span className="font-medium">
-                    10.000+ Mutlu Müşteri
+                    14 Kişilik Profesyonel Ekip
                   </span>
                 </li>
                 <li className="flex items-center gap-3 text-slate-700">
                   <div className="flex-shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Checkmark24Regular className="h-4 w-4 text-emerald-600" />
                   </div>
-                  <span className="font-medium">
-                    7/24 Profesyonel Destek
-                  </span>
+                  <span className="font-medium">2 Bakanlık Nezdinde Takip</span>
                 </li>
               </ul>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
-              <Link href="/destinasyonlar/yurt-disi">
+              <Link href="/hizmetler">
                 <Button
                   size="lg"
                   className="bg-gradient-to-r from-blue-600 to-emerald-600 hover:from-blue-700 hover:to-emerald-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 group w-full sm:w-auto"
                 >
-                  <span>Turları Keşfet</span>
+                  <span>Hizmetlerimiz</span>
                   <ArrowRight24Regular className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </Link>
