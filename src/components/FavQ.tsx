@@ -215,6 +215,8 @@ export default function FavQ() {
                   type="button"
                   onClick={() => toggleFaq(faq.id)}
                   className="w-full px-6 py-5 flex items-start justify-between gap-4 text-left group"
+                  aria-expanded={openId === faq.id}
+                  aria-label={`${faq.question} - Cevabı ${openId === faq.id ? "gizle" : "göster"}`}
                 >
                   <div className="flex items-start gap-3 flex-1">
                     <div className="mt-1 shrink-0">
@@ -241,7 +243,7 @@ export default function FavQ() {
                         : "rotate-0 text-slate-400"
                     }`}
                   >
-                    <ChevronDown className="w-6 h-6" />
+                    <ChevronDown className="w-6 h-6" aria-hidden="true" />
                   </div>
                 </button>
 

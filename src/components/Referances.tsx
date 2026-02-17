@@ -1,10 +1,10 @@
 "use client";
 
-import { useCallback } from "react";
-import Image from "next/image";
-import { ArrowRight, Star, ChevronLeft, ChevronRight } from "lucide-react";
-import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
+import useEmblaCarousel from "embla-carousel-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Star } from "lucide-react";
+import Image from "next/image";
+import { useCallback } from "react";
 
 // Referans firmaları
 const references = [
@@ -102,7 +102,7 @@ export default function References() {
                   <div className="relative w-24 h-24 flex items-center justify-center p-2">
                     <Image
                       src={reference.logo}
-                      alt={`${reference.name} Logo`}
+                      alt={`${reference.name} - OY Consultant'ın referans müşterisi, turizm sektöründe başarılı belgelendirme projesi tamamlandı`}
                       width={96}
                       height={96}
                       loading="lazy"
@@ -213,7 +213,10 @@ export default function References() {
                   className="w-8 h-8 rounded-full border border-slate-300 hover:border-blue-600 hover:bg-blue-50 flex items-center justify-center transition-colors"
                   aria-label="Önceki yorum"
                 >
-                  <ChevronLeft className="text-slate-700 w-5 h-5" />
+                  <ChevronLeft
+                    className="text-slate-700 w-5 h-5"
+                    aria-hidden="true"
+                  />
                 </button>
                 <button
                   type="button"
@@ -221,7 +224,10 @@ export default function References() {
                   className="w-8 h-8 rounded-full border border-slate-300 hover:border-blue-600 hover:bg-blue-50 flex items-center justify-center transition-colors"
                   aria-label="Sonraki yorum"
                 >
-                  <ChevronRight className="text-slate-700 w-5 h-5" />
+                  <ChevronRight
+                    className="text-slate-700 w-5 h-5"
+                    aria-hidden="true"
+                  />
                 </button>
               </div>
             </div>
@@ -236,9 +242,10 @@ export default function References() {
           <button
             type="button"
             className="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-linear-to-r from-blue-600 to-emerald-600 hover:from-blue-700 hover:to-emerald-700 transition-all duration-200 shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+            aria-label="Tüm müşteri başarı hikayelerini ve referanslarımızı görüntüle"
           >
             Tüm Başarı Hikayelerini Görüntüle
-            <ArrowRight className="ml-2 h-5 w-5" />
+            <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
           </button>
         </div>
       </div>

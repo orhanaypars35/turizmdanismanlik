@@ -70,7 +70,7 @@ function Navbar() {
           <div className="lg:hidden flex items-center flex-1">
             <Image
               src="/icon.png"
-              alt="OY Consultant Logo"
+              alt="OY Consultant - Turizm Danışmanlık Firması Logosu"
               width={40}
               height={40}
               sizes="40px"
@@ -90,7 +90,7 @@ function Navbar() {
                     href="/"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Home className="mr-2 h-4 w-4" />
+                    <Home className="mr-2 h-4 w-4" aria-hidden="true" />
                     Ana Sayfa
                   </Link>
                 </NavigationMenuItem>
@@ -100,14 +100,14 @@ function Navbar() {
                     href="/#referanslar"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Star className="mr-2 h-4 w-4" />
+                    <Star className="mr-2 h-4 w-4" aria-hidden="true" />
                     Referanslar
                   </Link>
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
                   <NavigationMenuTrigger>
-                    <Briefcase className="mr-2 h-4 w-4" />
+                    <Briefcase className="mr-2 h-4 w-4" aria-hidden="true" />
                     Hizmetler
                   </NavigationMenuTrigger>
                   <NavigationMenuContent className="bg-white rounded-lg border border-slate-200 shadow-lg">
@@ -135,7 +135,7 @@ function Navbar() {
                     href="/blog"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <FileText className="mr-2 h-4 w-4" />
+                    <FileText className="mr-2 h-4 w-4" aria-hidden="true" />
                     Blog
                   </Link>
                 </NavigationMenuItem>
@@ -145,7 +145,7 @@ function Navbar() {
                     href="/iletisim"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Mail className="mr-2 h-4 w-4" />
+                    <Mail className="mr-2 h-4 w-4" aria-hidden="true" />
                     İletişim
                   </Link>
                 </NavigationMenuItem>
@@ -157,8 +157,8 @@ function Navbar() {
           <div className="lg:hidden">
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
-                  <Menu />
+                <Button variant="ghost" size="icon" aria-label="Menüyü aç">
+                  <Menu aria-hidden="true" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-80">
