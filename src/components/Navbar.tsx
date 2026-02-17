@@ -10,12 +10,18 @@ import {
   Mail24Regular,
   List24Regular,
   Star24Regular,
-  BuildingMultiple24Regular,
-  DocumentBulletList24Regular,
-  Airplane24Regular,
-  ConferenceRoom24Regular,
-  HeartPulse24Regular,
-  CompassNorthwest24Regular,
+  Certificate24Regular,
+  Food24Regular,
+  Building24Regular,
+  BuildingBank24Regular,
+  Document24Regular,
+  EarthLeaf24Regular,
+  PersonHome24Regular,
+  BuildingHome24Regular,
+  Rename24Regular,
+  Beach24Regular,
+  Target24Regular,
+  VehicleShip24Regular,
 } from "@fluentui/react-icons";
 import {
   NavigationMenu,
@@ -31,6 +37,27 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
+import { HIZMETLER } from "@/lib/hizmetler";
+
+const HIZMET_ICONLARI: Record<
+  string,
+  React.ComponentType<{ className?: string }>
+> = {
+  "turizm-isletme-belgesi": Certificate24Regular,
+  "gastronomi-turizm-belgesi": Food24Regular,
+  "ozel-tesis-turizm-belgesi": Building24Regular,
+  "turizm-yatirim-belgesi": BuildingBank24Regular,
+  "kismi-turizm-isletme-belgesi": Document24Regular,
+  "surdurulebilir-turizm-programi-sertifikasi": EarthLeaf24Regular,
+  "seyahat-acentasi-belgesi": Briefcase24Regular,
+  "turizm-amacli-kiralama-konut-izin-belgesi": PersonHome24Regular,
+  "basit-konaklama-tesis-belgesi": BuildingHome24Regular,
+  "lokanta-turizm-belgesi": Food24Regular,
+  "turizm-belgesi-isim-degisikligi-ve-belge-devi": Rename24Regular,
+  "plaj-isletme-belgesi": Beach24Regular,
+  "turizm-tesvik-belgesi": Target24Regular,
+  "deniz-turizmi-isletme-belgesi": VehicleShip24Regular,
+};
 
 function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -68,7 +95,7 @@ function Navbar() {
 
                 <NavigationMenuItem>
                   <Link
-                    href="/referanslar"
+                    href="/#referanslar"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
                     <Star24Regular className="mr-2 h-4 w-4" />
@@ -82,61 +109,21 @@ function Navbar() {
                     Hizmetler
                   </NavigationMenuTrigger>
                   <NavigationMenuContent className="bg-white rounded-lg border border-slate-200 shadow-lg">
-                    <ul className="w-75 p-2">
-                      <li>
-                        <Link
-                          href="/hizmetler/otel-konaklama"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <BuildingMultiple24Regular className="h-4 w-4 shrink-0" />
-                          Otel & Konaklama
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/hizmetler/vize-pasaport"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <DocumentBulletList24Regular className="h-4 w-4 shrink-0" />
-                          Vize & Pasaport
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/hizmetler/ucak-transfer"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <Airplane24Regular className="h-4 w-4 shrink-0" />
-                          Uçak & Transfer
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/hizmetler/kultur-tur"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <CompassNorthwest24Regular className="h-4 w-4 shrink-0" />
-                          Kültür Turları
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/hizmetler/mice"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <ConferenceRoom24Regular className="h-4 w-4 shrink-0" />
-                          MICE
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/hizmetler/saglik-turizmi"
-                          className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                        >
-                          <HeartPulse24Regular className="h-4 w-4 shrink-0" />
-                          Sağlık Turizmi
-                        </Link>
-                      </li>
+                    <ul className="w-[420px] max-h-[70vh] overflow-y-auto p-2">
+                      {HIZMETLER.map((hizmet) => {
+                        const Icon = HIZMET_ICONLARI[hizmet.slug];
+                        return (
+                          <li key={hizmet.slug}>
+                            <Link
+                              href={`/hizmetler/${hizmet.slug}`}
+                              className="flex items-center gap-2 rounded-md px-3 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                            >
+                              {Icon && <Icon className="h-4 w-4 shrink-0" />}
+                              {hizmet.title}
+                            </Link>
+                          </li>
+                        );
+                      })}
                     </ul>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
@@ -186,7 +173,7 @@ function Navbar() {
 
                   <div className="border-t pt-4">
                     <Link
-                      href="/referanslar"
+                      href="/#referanslar"
                       className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
                       onClick={() => setMobileMenuOpen(false)}
                     >
@@ -199,54 +186,20 @@ function Navbar() {
                     <div className="px-4 pb-2 text-xs font-semibold text-slate-500 uppercase">
                       Hizmetler
                     </div>
-                    <Link
-                      href="/hizmetler/otel-konaklama"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <BuildingMultiple24Regular className="h-4 w-4" />
-                      <span className="text-sm">Otel & Konaklama</span>
-                    </Link>
-                    <Link
-                      href="/hizmetler/vize-pasaport"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <DocumentBulletList24Regular className="h-4 w-4" />
-                      <span className="text-sm">Vize & Pasaport</span>
-                    </Link>
-                    <Link
-                      href="/hizmetler/ucak-transfer"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <Airplane24Regular className="h-4 w-4" />
-                      <span className="text-sm">Uçak & Transfer</span>
-                    </Link>
-                    <Link
-                      href="/hizmetler/kultur-tur"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <CompassNorthwest24Regular className="h-4 w-4" />
-                      <span className="text-sm">Kültür Turları</span>
-                    </Link>
-                    <Link
-                      href="/hizmetler/mice"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <ConferenceRoom24Regular className="h-4 w-4" />
-                      <span className="text-sm">MICE</span>
-                    </Link>
-                    <Link
-                      href="/hizmetler/saglik-turizmi"
-                      className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      <HeartPulse24Regular className="h-4 w-4" />
-                      <span className="text-sm">Sağlık Turizmi</span>
-                    </Link>
+                    {HIZMETLER.map((hizmet) => {
+                      const Icon = HIZMET_ICONLARI[hizmet.slug];
+                      return (
+                        <Link
+                          key={hizmet.slug}
+                          href={`/hizmetler/${hizmet.slug}`}
+                          className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
+                          onClick={() => setMobileMenuOpen(false)}
+                        >
+                          {Icon && <Icon className="h-4 w-4 shrink-0" />}
+                          <span className="text-sm">{hizmet.title}</span>
+                        </Link>
+                      );
+                    })}
                   </div>
 
                   <div className="border-t pt-4">

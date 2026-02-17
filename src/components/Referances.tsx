@@ -73,7 +73,10 @@ export default function References() {
   }, [emblaApi]);
 
   return (
-    <section className="relative py-16 md:py-24 px-4 lg:px-8 bg-linear-to-br from-blue-50 via-white to-emerald-50">
+    <section
+      id="referanslar"
+      className="relative py-16 md:py-24 px-4 lg:px-8 bg-linear-to-br from-blue-50 via-white to-emerald-50"
+    >
       <div className="max-w-7xl mx-auto">
         {/* Hero / Intro Section */}
         <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16 space-y-4">
@@ -107,6 +110,9 @@ export default function References() {
                       alt={`${reference.name} Logo`}
                       width={96}
                       height={96}
+                      loading="lazy"
+                      quality={75}
+                      sizes="96px"
                       className={`object-contain max-w-full max-h-full ${
                         reference.id === 5 ? "scale-150" : ""
                       }`}
