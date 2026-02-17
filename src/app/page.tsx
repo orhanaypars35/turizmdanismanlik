@@ -1,5 +1,5 @@
-import dynamic from "next/dynamic
 import dynamic from "next/dynamic";
+import { Suspense } from "react";
 import Hero from "@/components/Hero";
 
 // Dynamic imports ile lazy loading
