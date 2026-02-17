@@ -20,7 +20,7 @@ function Footer() {
                 alt="OY Consultant Logo"
                 width={40}
                 height={40}
-                className="h-10 w-15"
+                className="h-10 w-10"
               />
               <h3 className="text-xl font-bold text-slate-900">
                 OY Consultant

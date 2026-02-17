@@ -75,7 +75,7 @@ function Navbar() {
               height={40}
               sizes="40px"
               priority
-              className="h-10 w-15"
+              className="h-10 w-10"
             />
             <span className="text-md font-bold text-slate-900">
               OY Consultant | Turizm Danışmanlık
