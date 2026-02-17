@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import FloatingContactButtons from "@/components/FloatingContactButtons";
-import Footer from "@/components/Footer";
 import NavbarClient from "@/components/NavbarClient";
+
+const FloatingContactButtons = dynamic(
+  () => import("@/components/FloatingContactButtons"),
+);
+
+const Footer = dynamic(() => import("@/components/Footer"));
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
   preload: true,
   fallback: ["system-ui", "arial"],
@@ -15,7 +20,7 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
   preload: false,
   fallback: ["monospace"],
@@ -78,6 +83,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="tr">
+      <head>
+        <link rel="preconnect" href="https://images.unsplash.com" />
+        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

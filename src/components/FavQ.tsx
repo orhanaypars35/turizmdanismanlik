@@ -3,11 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Script from "next/script";
-import {
-  ChevronDown24Regular,
-  QuestionCircle24Regular,
-  Lightbulb24Regular,
-} from "@fluentui/react-icons";
+import { ChevronDown, CircleHelp, Lightbulb } from "lucide-react";
 
 // Tip Tanımlaması
 type FAQItem = {
@@ -192,7 +188,7 @@ export default function FavQ() {
           {/* Header */}
           <div className="text-center mb-12 md:mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold bg-blue-600/10 text-blue-700 uppercase tracking-wide mb-4 border border-blue-100">
-              <QuestionCircle24Regular className="w-4 h-4" />
+              <CircleHelp className="w-4 h-4" />
               Belgelendirme Rehberi & SSS
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-4">
@@ -222,7 +218,7 @@ export default function FavQ() {
                 >
                   <div className="flex items-start gap-3 flex-1">
                     <div className="mt-1 shrink-0">
-                      <Lightbulb24Regular
+                      <Lightbulb
                         className={`w-6 h-6 transition-colors duration-300 ${
                           openId === faq.id
                             ? "text-blue-600"
@@ -245,7 +241,7 @@ export default function FavQ() {
                         : "rotate-0 text-slate-400"
                     }`}
                   >
-                    <ChevronDown24Regular className="w-6 h-6" />
+                    <ChevronDown className="w-6 h-6" />
                   </div>
                 </button>
 

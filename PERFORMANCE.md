@@ -2,154 +2,99 @@
 
 Bu dosya, projede yapılan performans optimizasyonlarını detaylı olarak açıklar.
 
-## 🚀 Uygulanan Optimizasyonlar
+## Uygulanan Optimizasyonlar
 
-### 1. **Next.js Configuration**
+### 1. GSAP Kaldırma & CSS Animasyonları
 
-- ✅ **Image Optimization**: WebP ve AVIF formatları etkinleştirildi
-- ✅ **Compression**: Gzip/Brotli sıkıştırma aktif
-- ✅ **SWC Minification**: JavaScript dosyaları minify ediliyor
-- ✅ **Production Source Maps**: Kapatıldı (bundle size küçültmek için)
-- ✅ **Powered-By Header**: Kaldırıldı (güvenlik)
+- GSAP kütüphanesi (~30KB gzipped) tamamen kaldırıldı
+- Hero bileşenindeki tüm animasyonlar CSS `@keyframes` ile yeniden yazıldı
+- `fadeInUp`, `fadeInLeft`, `fadeInScale`, `float` animasyonları eklendi
+- `animation-delay` sınıflarıyla sıralı giriş efekti sağlandı
+- Sürekli float animasyonu CSS `transform` bazlı — GPU hızlandırmalı
 
-### 2. **Code Splitting & Lazy Loading**
+### 2. CLS (Cumulative Layout Shift) Düzeltmeleri
 
-- ✅ **Dynamic Imports**: References ve FavQ componentleri lazy load edildi
-- ✅ **Suspense Boundaries**: Loading durumları için fallback UI eklendi
-- ✅ **Footer & FloatingButtons**: Dynamic import ile yükleniyor
+- NavbarClient'taki `mounted` state pattern'i kaldırıldı
+- SSR'da `null` döndürme sorunu giderildi — navbar artık SSR'da da render ediliyor
+- ~64px'lik layout shift tamamen çözüldü
+- Tüm görsellerde `width/height` veya `fill` + `aspect-ratio` mevcut
 
-### 3. **Font Optimization**
+### 3. Code Splitting & Lazy Loading
 
-- ✅ **Font Display Swap**: Flash of unstyled text (FOUT) önlendi
-- ✅ **Preload**: Kritik fontlar preload ediliyor
-- ✅ **Fallback Fonts**: System fontlar fallback olarak ayarlandı
+- `Footer` bileşeni `next/dynamic` ile lazy yükleniyor
+- `FloatingContactButtons` bileşeni `next/dynamic` ile `ssr: false` olarak yükleniyor
+- `References` ve `FavQ` bileşenleri `next/dynamic` + `Suspense` ile yükleniyor
 
-### 4. **Image Optimization**
+### 4. İkon Kütüphanesi Konsolidasyonu
 
-- ✅ **Priority Attribute**: Hero image için priority eklendi
-- ✅ **Lazy Loading**: Referans logoları lazy load
-- ✅ **Quality Settings**: Uygun quality değerleri (75-85)
-- ✅ **Sizes Attribute**: Responsive image boyutları
-- ✅ **Modern Formats**: WebP ve AVIF desteği
+- `@fluentui/react-icons` (~50MB unpackaged) tamamen kaldırıldı
+- Tüm ikonlar `lucide-react`'a taşındı (shadcn varsayılanıyla tutarlı)
+- Tek ikon kütüphanesi — daha küçük bundle
 
-### 5. **SEO & Metadata**
+### 5. Font Optimizasyonu
 
-- ✅ **Rich Metadata**: OpenGraph, Twitter Cards
-- ✅ **Robots.txt**: Arama motoru optimizasyonu
-- ✅ **Sitemap.xml**: Otomatik sitemap oluşturma
-- ✅ **Manifest.json**: PWA desteği
-- ✅ **Structured Data**: JSON-LD schema (FAQ componentinde)
+- `next/font/google` ile Geist Sans ve Geist Mono yükleniyor
+- `display: "swap"` ile FOIT (Flash of Invisible Text) önlendi
+- `subsets: ["latin", "latin-ext"]` — Türkçe karakterler (ğ, ü, ö, ş, ç, ı) için tam destek
+- `preload: true` kritik font için, `preload: false` mono font için
+- Fallback fontlar tanımlı: `system-ui, arial` / `monospace`
 
-### 6. **CSS Optimization**
+### 6. Resim Optimizasyonu
 
-- ✅ **Tailwind JIT**: Just-in-time compilation
-- ✅ **Unused CSS**: Tekrarlanan CSS kuralları kaldırıldı
-- ✅ **CSS-in-JS**: Inline critical CSS
+- Tüm görseller `next/image` bileşeni kullanıyor
+- Hero görseli `priority` attribute'una sahip (LCP öğesi)
+- Navbar logosu `priority` + `sizes="40px"` ile optimize edildi
+- Referans logoları PNG/JPG → WebP formatına dönüştürüldü (~%50-70 boyut azalması)
+- Image formats: AVIF > WebP sıralaması (`next.config.ts`)
+- `minimumCacheTTL: 2592000` (30 gün) — gereksiz re-optimization önlendi
+- `navbarbackground.png` (dekoratif, %5 opacity) kaldırıldı — gereksiz ağ isteği
 
-### 7. **JavaScript Optimization**
+### 7. Ağ Optimizasyonları
 
-- ✅ **React Compiler**: Next.js 15 React Compiler aktif
-- ✅ **Tree Shaking**: Kullanılmayan kod otomatik kaldırılıyor
-- ✅ **Code Minification**: Production build'de minify
+- `<link rel="preconnect">` Unsplash görselleri için eklendi
+- `<link rel="dns-prefetch">` Unsplash için eklendi
+- Statik varlıklara `Cache-Control: public, max-age=31536000, immutable` header'ı
+- `/_next/static/` dosyalarına uzun süreli cache header'ı
 
-## 📊 Beklenen Performans İyileştirmeleri
+### 8. CSS Optimizasyonu
 
-### Lighthouse Scores (Before → After)
+- Dark mode CSS değişkenleri kaldırıldı (kullanılmıyordu)
+- Sidebar CSS değişkenleri kaldırıldı (sidebar yok)
+- Tailwind v4 JIT — kullanılmayan CSS otomatik tree-shake
+- FloatingContactButtons'ta `animate-ping` → `animate-pulse` (daha hafif CPU)
 
-- **Performance**: 65 → 90+
-- **SEO**: 75 → 95+
-- **Best Practices**: 80 → 95+
-- **Accessibility**: 85 → 90+
+### 9. Bağımlılık Temizliği
 
-### Core Web Vitals
+Kaldırılan paketler:
 
-- **LCP (Largest Contentful Paint)**: < 2.5s
-- **FID (First Input Delay)**: < 100ms
-- **CLS (Cumulative Layout Shift)**: < 0.1
+- `gsap` — CSS animasyonlarıyla değiştirildi
+- `@fluentui/react-icons` — lucide-react ile değiştirildi
+- `@lottiefiles/dotlottie-react` — kullanılmıyordu
+- `next-themes` — kullanılmıyordu
+- `@radix-ui/react-dialog`, `@hookform/resolvers`, `react-hook-form`, `zod`
+- `cmdk`, `input-otp`, `react-day-picker`, `date-fns`
+- `react-resizable-panels`, `sonner`, `vaul`
 
-### Bundle Size Reduction
+38 kullanılmayan shadcn UI bileşen dosyası silindi (42'den 4'ü kaldı: button, navigation-menu, sheet, tooltip).
 
-- **First Load JS**: ~30% azalma (lazy loading sayesinde)
-- **Image Assets**: ~40% azalma (WebP/AVIF + quality ayarları)
+### 10. Next.js Konfigürasyonu
 
-## 🔧 Ek Optimizasyon Önerileri
+- React Compiler aktif
+- Gzip/Brotli sıkıştırma aktif
+- Production source maps kapalı
+- Custom `headers()` fonksiyonu ile static asset cache
 
-### Hemen Uygulanabilir
+## Core Web Vitals Hedefleri
 
-1. **CDN Kullanımı**: Static assetler için Vercel CDN kullanılıyor
-2. **Caching Strategy**:
-   - Static files: 1 yıl cache
-   - Images: 60 gün cache (minimumCacheTTL)
-   - API routes: Cache-Control headers
+- **LCP**: < 2.5s (Hero görseli `priority` + AVIF + preload)
+- **INP**: < 200ms (GSAP kaldırıldı, daha az JS)
+- **CLS**: < 0.1 (NavbarClient CLS düzeltmesi, sabit boyutlu görseller)
 
-### İleri Optimizasyonlar (İsteğe Bağlı)
-
-1. **Service Worker**: Offline support için
-2. **Prefetching**: Link prefetch stratejisi
-3. **Image Blur Placeholder**: Loading sırasında blur effect
-4. **Critical CSS Inline**: Above-the-fold CSS inline
-5. **Font Subsetting**: Sadece kullanılan karakterler
-
-## 📦 Dosya Boyutları (Tahmini)
-
-```
-Before Optimization:
-├── Total Bundle Size: ~500KB
-├── Images: ~5MB
-└── First Load: ~400KB
-
-After Optimization:
-├── Total Bundle Size: ~350KB (-30%)
-├── Images: ~3MB (-40%)
-└── First Load: ~250KB (-37.5%)
-```
-
-## ✅ Kontrol Listesi
-
-- [x] Next.js config optimizasyonu
-- [x] Dynamic imports
-- [x] Image optimization
-- [x] Font optimization
-- [x] SEO metadata
-- [x] Sitemap.xml
-- [x] Robots.txt
-- [x] Manifest.json
-- [x] CSS cleanup
-- [x] Lazy loading
-- [x] Suspense boundaries
-- [x] Code splitting
-
-## 🧪 Test Etme
-
-Performance'ı test etmek için:
-
-1. **Lighthouse**:
-
-   ```bash
-   npm run build
-   npm run start
-   # Chrome DevTools > Lighthouse
-   ```
-
-2. **WebPageTest**: https://webpagetest.org
-3. **PageSpeed Insights**: https://pagespeed.web.dev
-
-## 🌟 Production Deployment
+## Test Etme
 
 ```bash
-# Build project
 npm run build
-
-# Test production build locally
 npm run start
-
-# Deploy to Vercel
-vercel --prod
+# Chrome DevTools > Lighthouse
+# https://pagespeed.web.dev
 ```
-
-## 📝 Notlar
-
-- Tüm optimizasyonlar production build'de çalışır
-- Development mode'da bazı optimizasyonlar devre dışıdır
-- Image optimization Vercel'de otomatik çalışır
-- Bundle analyzer ile size analizi yapılabilir: `npm run analyze`

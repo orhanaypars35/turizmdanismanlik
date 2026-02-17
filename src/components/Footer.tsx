@@ -1,11 +1,6 @@
 "use client";
 
-import {
-  Mail24Regular,
-  Phone24Regular,
-  Location24Regular,
-  Globe24Regular,
-} from "@fluentui/react-icons";
+import { Mail, Phone, MapPin, Globe } from "lucide-react";
 import Link from "next/link";
 
 function Footer() {
@@ -214,11 +209,11 @@ function Footer() {
             <h4 className="text-white font-semibold text-lg mb-4">İletişim</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Location24Regular className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
                 <span className="text-slate-400 text-sm">İzmir , Türkiye</span>
               </li>
               <li className="flex items-start gap-3">
-                <Phone24Regular className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                <Phone className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                 <div className="flex flex-col gap-1">
                   <a
                     href="tel:+902121234567"
@@ -235,7 +230,7 @@ function Footer() {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mail24Regular className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
                 <a
                   href="mailto:info@oyconsult.com"
                   className="text-slate-400 hover:text-white transition-colors text-sm"
@@ -244,7 +239,7 @@ function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <Globe24Regular className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+                <Globe className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                 <a
                   href="https://www.oyconsult.com"
                   target="_blank"

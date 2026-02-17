@@ -57,7 +57,7 @@ function FloatingContactButtons() {
               aria-label="WhatsApp ile iletişime geç"
             >
               {/* Pulse Animation Ring */}
-              <span className="absolute inline-flex h-[85%] w-[85%] rounded-full bg-[#25D366] opacity-30 animate-ping group-hover:animate-none"></span>
+              <span className="absolute inline-flex h-[85%] w-[85%] rounded-full bg-[#25D366] opacity-30 animate-pulse"></span>
 
               {/* Icon Container */}
               <span className="relative inline-flex items-center justify-center text-white group-hover:scale-110 transition-transform duration-200">
@@ -84,7 +84,7 @@ function FloatingContactButtons() {
               aria-label="Telefon ile ara"
             >
               {/* Pulse Animation Ring */}
-              <span className="absolute inline-flex h-[85%] w-[85%] rounded-full bg-blue-600 opacity-30 animate-ping group-hover:animate-none"></span>
+              <span className="absolute inline-flex h-[85%] w-[85%] rounded-full bg-blue-600 opacity-30 animate-pulse"></span>
 
               {/* Icon Container */}
               <span className="relative inline-flex items-center justify-center text-white group-hover:scale-110 group-hover:rotate-12 transition-all duration-200">

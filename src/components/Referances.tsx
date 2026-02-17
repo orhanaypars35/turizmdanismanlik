@@ -2,25 +2,20 @@
 
 import { useCallback } from "react";
 import Image from "next/image";
-import {
-  ArrowRight24Regular,
-  Star24Filled,
-  ChevronLeft24Regular,
-  ChevronRight24Regular,
-} from "@fluentui/react-icons";
+import { ArrowRight, Star, ChevronLeft, ChevronRight } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 
 // Referans firmaları
 const references = [
-  { id: 1, name: "Hilton Hotels", logo: "/hilton-logo.png" },
-  { id: 2, name: "Rixos Hotels", logo: "/rixos-logo.png" },
-  { id: 3, name: "Divan Hotels", logo: "/divan-logo.png" },
-  { id: 4, name: "Sheraton Hotels", logo: "/sheraton-logo.jpg" },
-  { id: 5, name: "Dedeman Hotels", logo: "/dedeman-logo.png" },
-  { id: 6, name: "Ramada Hotels", logo: "/ramada-logo.jpg" },
-  { id: 7, name: "Titanic Hotels", logo: "/titanic-hotel-logo.png" },
-  { id: 8, name: "Anemon Hotels", logo: "/anemon-logo.png" },
+  { id: 1, name: "Hilton Hotels", logo: "/hilton-logo.webp" },
+  { id: 2, name: "Rixos Hotels", logo: "/rixos-logo.webp" },
+  { id: 3, name: "Divan Hotels", logo: "/divan-logo.webp" },
+  { id: 4, name: "Sheraton Hotels", logo: "/sheraton-logo.webp" },
+  { id: 5, name: "Dedeman Hotels", logo: "/dedeman-logo.webp" },
+  { id: 6, name: "Ramada Hotels", logo: "/ramada-logo.webp" },
+  { id: 7, name: "Titanic Hotels", logo: "/titanic-hotel-logo.webp" },
+  { id: 8, name: "Anemon Hotels", logo: "/anemon-logo.webp" },
 ];
 
 // Google yorumları
@@ -162,7 +157,7 @@ export default function References() {
                 </div>
                 <div className="ml-auto flex items-center gap-1">
                   <span className="text-xl font-bold text-slate-900">5.0</span>
-                  <Star24Filled className="text-yellow-400 w-5 h-5" />
+                  <Star className="text-yellow-400 w-5 h-5 fill-yellow-400" />
                 </div>
               </div>
 
@@ -193,9 +188,9 @@ export default function References() {
                         {/* Rating */}
                         <div className="flex gap-1">
                           {[...Array(review.rating)].map((_, i) => (
-                            <Star24Filled
+                            <Star
                               key={`star-${review.id}-${i}`}
-                              className="text-yellow-400 w-4 h-4"
+                              className="text-yellow-400 w-4 h-4 fill-yellow-400"
                             />
                           ))}
                         </div>
@@ -218,7 +213,7 @@ export default function References() {
                   className="w-8 h-8 rounded-full border border-slate-300 hover:border-blue-600 hover:bg-blue-50 flex items-center justify-center transition-colors"
                   aria-label="Önceki yorum"
                 >
-                  <ChevronLeft24Regular className="text-slate-700 w-5 h-5" />
+                  <ChevronLeft className="text-slate-700 w-5 h-5" />
                 </button>
                 <button
                   type="button"
@@ -226,7 +221,7 @@ export default function References() {
                   className="w-8 h-8 rounded-full border border-slate-300 hover:border-blue-600 hover:bg-blue-50 flex items-center justify-center transition-colors"
                   aria-label="Sonraki yorum"
                 >
-                  <ChevronRight24Regular className="text-slate-700 w-5 h-5" />
+                  <ChevronRight className="text-slate-700 w-5 h-5" />
                 </button>
               </div>
             </div>
@@ -243,7 +238,7 @@ export default function References() {
             className="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-linear-to-r from-blue-600 to-emerald-600 hover:from-blue-700 hover:to-emerald-700 transition-all duration-200 shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
           >
             Tüm Başarı Hikayelerini Görüntüle
-            <ArrowRight24Regular className="ml-2 h-5 w-5" />
+            <ArrowRight className="ml-2 h-5 w-5" />
           </button>
         </div>
       </div>

@@ -4,25 +4,25 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import {
-  Home24Regular,
-  Briefcase24Regular,
-  DocumentText24Regular,
-  Mail24Regular,
-  List24Regular,
-  Star24Regular,
-  Certificate24Regular,
-  Food24Regular,
-  Building24Regular,
-  BuildingBank24Regular,
-  Document24Regular,
-  EarthLeaf24Regular,
-  PersonHome24Regular,
-  BuildingHome24Regular,
-  Rename24Regular,
-  Beach24Regular,
-  Target24Regular,
-  VehicleShip24Regular,
-} from "@fluentui/react-icons";
+  Home,
+  Briefcase,
+  FileText,
+  Mail,
+  Menu,
+  Star,
+  Award,
+  UtensilsCrossed,
+  Building2,
+  Landmark,
+  File,
+  Leaf,
+  UserCheck,
+  Hotel,
+  PenLine,
+  Umbrella,
+  Target,
+  Ship,
+} from "lucide-react";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -43,20 +43,20 @@ const HIZMET_ICONLARI: Record<
   string,
   React.ComponentType<{ className?: string }>
 > = {
-  "turizm-isletme-belgesi": Certificate24Regular,
-  "gastronomi-turizm-belgesi": Food24Regular,
-  "ozel-tesis-turizm-belgesi": Building24Regular,
-  "turizm-yatirim-belgesi": BuildingBank24Regular,
-  "kismi-turizm-isletme-belgesi": Document24Regular,
-  "surdurulebilir-turizm-programi-sertifikasi": EarthLeaf24Regular,
-  "seyahat-acentasi-belgesi": Briefcase24Regular,
-  "turizm-amacli-kiralama-konut-izin-belgesi": PersonHome24Regular,
-  "basit-konaklama-tesis-belgesi": BuildingHome24Regular,
-  "lokanta-turizm-belgesi": Food24Regular,
-  "turizm-belgesi-isim-degisikligi-ve-belge-devi": Rename24Regular,
-  "plaj-isletme-belgesi": Beach24Regular,
-  "turizm-tesvik-belgesi": Target24Regular,
-  "deniz-turizmi-isletme-belgesi": VehicleShip24Regular,
+  "turizm-isletme-belgesi": Award,
+  "gastronomi-turizm-belgesi": UtensilsCrossed,
+  "ozel-tesis-turizm-belgesi": Building2,
+  "turizm-yatirim-belgesi": Landmark,
+  "kismi-turizm-isletme-belgesi": File,
+  "surdurulebilir-turizm-programi-sertifikasi": Leaf,
+  "seyahat-acentasi-belgesi": Briefcase,
+  "turizm-amacli-kiralama-konut-izin-belgesi": UserCheck,
+  "basit-konaklama-tesis-belgesi": Hotel,
+  "lokanta-turizm-belgesi": UtensilsCrossed,
+  "turizm-belgesi-isim-degisikligi-ve-belge-devi": PenLine,
+  "plaj-isletme-belgesi": Umbrella,
+  "turizm-tesvik-belgesi": Target,
+  "deniz-turizmi-isletme-belgesi": Ship,
 };
 
 function Navbar() {
@@ -73,6 +73,8 @@ function Navbar() {
               alt="OY Consultant Logo"
               width={40}
               height={40}
+              sizes="40px"
+              priority
               className="h-10 w-15"
             />
             <span className="text-md font-bold text-slate-900">
@@ -88,7 +90,7 @@ function Navbar() {
                     href="/"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Home24Regular className="mr-2 h-4 w-4" />
+                    <Home className="mr-2 h-4 w-4" />
                     Ana Sayfa
                   </Link>
                 </NavigationMenuItem>
@@ -98,14 +100,14 @@ function Navbar() {
                     href="/#referanslar"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Star24Regular className="mr-2 h-4 w-4" />
+                    <Star className="mr-2 h-4 w-4" />
                     Referanslar
                   </Link>
                 </NavigationMenuItem>
 
                 <NavigationMenuItem>
                   <NavigationMenuTrigger>
-                    <Briefcase24Regular className="mr-2 h-4 w-4" />
+                    <Briefcase className="mr-2 h-4 w-4" />
                     Hizmetler
                   </NavigationMenuTrigger>
                   <NavigationMenuContent className="bg-white rounded-lg border border-slate-200 shadow-lg">
@@ -133,7 +135,7 @@ function Navbar() {
                     href="/blog"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <DocumentText24Regular className="mr-2 h-4 w-4" />
+                    <FileText className="mr-2 h-4 w-4" />
                     Blog
                   </Link>
                 </NavigationMenuItem>
@@ -143,7 +145,7 @@ function Navbar() {
                     href="/iletisim"
                     className="inline-flex h-9 items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900"
                   >
-                    <Mail24Regular className="mr-2 h-4 w-4" />
+                    <Mail className="mr-2 h-4 w-4" />
                     İletişim
                   </Link>
                 </NavigationMenuItem>
@@ -156,7 +158,7 @@ function Navbar() {
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <List24Regular />
+                  <Menu />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-80">
@@ -167,7 +169,7 @@ function Navbar() {
                     className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
                     onClick={() => setMobileMenuOpen(false)}
                   >
-                    <Home24Regular className="h-5 w-5" />
+                    <Home className="h-5 w-5" />
                     <span className="font-medium">Ana Sayfa</span>
                   </Link>
 
@@ -177,7 +179,7 @@ function Navbar() {
                       className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
                       onClick={() => setMobileMenuOpen(false)}
                     >
-                      <Star24Regular className="h-5 w-5" />
+                      <Star className="h-5 w-5" />
                       <span className="font-medium">Referanslar</span>
                     </Link>
                   </div>
@@ -208,7 +210,7 @@ function Navbar() {
                       className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
                       onClick={() => setMobileMenuOpen(false)}
                     >
-                      <DocumentText24Regular className="h-5 w-5" />
+                      <FileText className="h-5 w-5" />
                       <span className="font-medium">Blog</span>
                     </Link>
                     <Link
@@ -216,7 +218,7 @@ function Navbar() {
                       className="flex items-center gap-3 px-4 py-2 rounded-md hover:bg-slate-100"
                       onClick={() => setMobileMenuOpen(false)}
                     >
-                      <Mail24Regular className="h-5 w-5" />
+                      <Mail className="h-5 w-5" />
                       <span className="font-medium">İletişim</span>
                     </Link>
                   </div>
