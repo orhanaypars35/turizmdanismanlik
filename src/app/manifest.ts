@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Turizm Danışmanlık | Profesyonel Belgelendirme Hizmetleri",
-    short_name: "Turizm Danışmanlık",
+    name: "OY Consultant | Turizm Ruhsat ve Belgesi Danışmanlık İzmir",
+    short_name: "OY Consultant",
     description:
-      "Turizm İşletme Belgesi, Gastronomi Belgesi ve Otel Ruhsatlandırma süreçlerinde profesyonel danışmanlık hizmeti.",
+      "İzmir'de turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi, restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip.",
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",

@@ -53,7 +53,9 @@ function Hero() {
                       aria-hidden="true"
                     />
                   </div>
-                  <span className="font-medium">2 Bakanlık Nezdinde Takip</span>
+                  <span className="font-medium">
+                    Çevre Şehircilik ve Kültür Bakanlığı nezninde takip.
+                  </span>
                 </li>
               </ul>
             </div>

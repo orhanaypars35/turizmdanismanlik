@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import Script from "next/script";
 import { Suspense } from "react";
 import Hero from "@/components/Hero";
 
@@ -19,9 +20,119 @@ const FavQ = dynamic(() => import("@/components/FavQ"), {
   ),
 });
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "OY Consultant Turizm Danışmanlık",
+  alternateName: "OY Consultant",
+  url: "https://turizmdanismanlik.vercel.app",
+  logo: "https://turizmdanismanlik.vercel.app/icon.png",
+  description:
+    "Turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi ve restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip hizmeti.",
+  email: "info@oyconsult.com",
+  telephone: "+905331679997",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Donanmacı, Salah Birsel Sk. No:16/1",
+    addressLocality: "Karşıyaka",
+    addressRegion: "İzmir",
+    postalCode: "35580",
+    addressCountry: "TR",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+905331679997",
+    contactType: "customer service",
+    areaServed: "TR",
+    availableLanguage: ["Turkish"],
+  },
+  sameAs: ["https://wa.me/905331679997"],
+};
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "OY Consultant Turizm Danışmanlık",
+  image: "https://turizmdanismanlik.vercel.app/weareworking.avif",
+  "@id": "https://turizmdanismanlik.vercel.app",
+  url: "https://turizmdanismanlik.vercel.app",
+  telephone: "+905331679997",
+  priceRange: "$$",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Donanmacı, Salah Birsel Sk. No:16/1",
+    addressLocality: "Karşıyaka",
+    addressRegion: "İzmir",
+    postalCode: "35580",
+    addressCountry: "TR",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 38.4472,
+    longitude: 27.1285,
+  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+      ],
+      opens: "09:00",
+      closes: "18:30",
+    },
+  ],
+  areaServed: {
+    "@type": "GeoCircle",
+    geoMidpoint: {
+      "@type": "GeoCoordinates",
+      latitude: 38.4472,
+      longitude: 27.1285,
+    },
+    geoRadius: "100000",
+  },
+  description:
+    "İzmir'de turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi, restoran belgesi ve gastronomi turizm belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip.",
+  slogan: "Turizmde Belgelendirme ve Ruhsat Süreçlerinde Yanınızdayız",
+  knowsAbout: [
+    "Turizm Ruhsat Belgesi",
+    "Turizm İşletme Belgesi",
+    "Otel Belgesi",
+    "Restoran Belgesi",
+    "Gastronomi Turizm Belgesi",
+    "Turizm Yatırım Belgesi",
+    "Turizm Teşvik Belgesi",
+    "Seyahat Acentası Belgesi",
+    "Plaj İşletme Belgesi",
+    "Deniz Turizmi Belgesi",
+    "Konaklama Tesisi Belgesi",
+    "Lokanta Turizm Belgesi",
+    "Sürdürülebilir Turizm Sertifikası",
+  ],
+};
+
 export default function Home() {
   return (
     <>
+      <Script
+        id="organization-schema"
+        type="application/ld+json"
+        suppressHydrationWarning
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <Script
+        id="local-business-schema"
+        type="application/ld+json"
+        suppressHydrationWarning
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema),
+        }}
+      />
+
       <Hero />
 
       <Suspense
