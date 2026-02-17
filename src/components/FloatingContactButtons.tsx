@@ -33,8 +33,8 @@ const PhoneIcon = () => (
 );
 
 function FloatingContactButtons() {
-  const phoneNumber = "+905551234567"; // Telefon numarasını buradan değiştirebilirsiniz
-  const whatsappNumber = "+905551234567"; // WhatsApp numarasını buradan değiştirebilirsiniz
+  const phoneNumber = "+905331679997";
+  const whatsappNumber = "+905331679997";
 
   const handlePhoneClick = () => {
     window.location.href = `tel:${phoneNumber}`;

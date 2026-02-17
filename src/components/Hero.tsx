@@ -75,16 +75,16 @@ function Hero() {
                 </Button>
               </Link>
 
-              <Link href="/iletisim" aria-label="Bizimle iletişime geçin">
+              <a href="tel:+905331679997" aria-label="Bizi hemen arayın">
                 <Button
                   size="lg"
                   variant="outline"
                   className="border-2 border-blue-600 text-blue-600 hover:bg-blue-50 shadow-md hover:shadow-lg transition-all duration-300 group w-full sm:w-auto"
                 >
                   <Phone className="mr-2 h-5 w-5" aria-hidden="true" />
-                  <span>Hemen İletişime Geçin</span>
+                  <span>Hemen Arayan</span>
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
 

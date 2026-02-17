@@ -185,7 +185,7 @@ function Navbar() {
                   </div>
 
                   <div className="border-t pt-4">
-                    <div className="px-4 pb-2 text-xs font-semibold text-slate-500 uppercase">
+                    <div className="px-4 pb-2 text-xs font-semibold text-slate-600 uppercase">
                       Hizmetler
                     </div>
                     {HIZMETLER.map((hizmet) => {

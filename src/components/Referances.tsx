@@ -78,9 +78,9 @@ export default function References() {
           <span className="inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold bg-blue-600/10 text-blue-700 uppercase tracking-wide">
             Güvenilen İş Ortakları
           </span>
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
             Türkiye'nin önde gelen kurumlarına hizmet veriyoruz
-          </h1>
+          </h2>
           <p className="text-lg text-slate-600 leading-relaxed">
             500+ ileri görüşlü şirkete güvenilir ve ölçeklenebilir çözümlerle
             dijital dönüşüm hedeflerine ulaşmalarında yardımcı olmaktan gurur
@@ -114,9 +114,9 @@ export default function References() {
                     />
                   </div>
                   {/* Company Name */}
-                  <h3 className="text-[10px] font-medium text-slate-500 leading-tight">
+                  <p className="text-[10px] font-medium text-slate-600 leading-tight">
                     &ldquo;{reference.name}&rdquo;
-                  </h3>
+                  </p>
                 </div>
               </div>
             ))}
@@ -179,7 +179,7 @@ export default function References() {
                             <div className="font-semibold text-slate-900 text-sm">
                               {review.author}
                             </div>
-                            <div className="text-xs text-slate-500">
+                            <div className="text-xs text-slate-600">
                               {review.date}
                             </div>
                           </div>

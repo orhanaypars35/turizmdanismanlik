@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 function BlogBreadcrumb() {
   return (
     <nav aria-label="Breadcrumb" className="mb-8">
-      <ol className="flex flex-wrap items-center gap-1 text-sm text-slate-500">
+      <ol className="flex flex-wrap items-center gap-1 text-sm text-slate-600">
         <li>
           <Link href="/" className="hover:text-slate-900 transition-colors">
             Ana Sayfa
@@ -73,7 +73,7 @@ export default function BlogPage() {
                 />
               </div>
               <div className="p-5 sm:p-6">
-                <div className="flex flex-wrap gap-3 text-xs text-slate-500 mb-3">
+                <div className="flex flex-wrap gap-3 text-xs text-slate-600 mb-3">
                   <span className="flex items-center gap-1">
                     <FolderOpen className="h-3.5 w-3.5" />
                     {post.category}
@@ -96,8 +96,8 @@ export default function BlogPage() {
 
         {BLOG_POSTS.length === 0 && (
           <div className="text-center py-16 bg-white rounded-xl border border-slate-100">
-            <p className="text-slate-500">Henüz blog yazısı bulunmuyor.</p>
-            <p className="text-slate-400 text-sm mt-2">
+            <p className="text-slate-600">Henüz blog yazısı bulunmuyor.</p>
+            <p className="text-slate-600 text-sm mt-2">
               Yakında yeni içeriklerle burada olacağız.
             </p>
           </div>

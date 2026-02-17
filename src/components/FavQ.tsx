@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { ChevronDown, CircleHelp, Lightbulb } from "lucide-react";
 import Link from "next/link";
 import Script from "next/script";
-import { ChevronDown, CircleHelp, Lightbulb } from "lucide-react";
+import { useState } from "react";
 
 // Tip Tanımlaması
 type FAQItem = {
@@ -224,7 +224,7 @@ export default function FavQ() {
                         className={`w-6 h-6 transition-colors duration-300 ${
                           openId === faq.id
                             ? "text-blue-600"
-                            : "text-slate-400 group-hover:text-blue-500"
+                            : "text-slate-600 group-hover:text-blue-500"
                         }`}
                       />
                     </div>
@@ -240,7 +240,7 @@ export default function FavQ() {
                     className={`shrink-0 mt-1 transition-transform duration-300 ${
                       openId === faq.id
                         ? "rotate-180 text-blue-600"
-                        : "rotate-0 text-slate-400"
+                        : "rotate-0 text-slate-600"
                     }`}
                   >
                     <ChevronDown className="w-6 h-6" aria-hidden="true" />
@@ -271,22 +271,26 @@ export default function FavQ() {
               Farklı bir sorunuz mu var?
             </h3>
             <p className="text-slate-600 mb-8 max-w-xl mx-auto">
-              Deneyimli ekibimiz size yardımcı olmak için hazır. Vize, uçak
-              bileti veya kurumsal talepleriniz için bize hemen ulaşın.
+              Deneyimli ekibimiz size yardımcı olmak için hazır. Turizm
+              belgelendirme süreçleri hakkında sorularınız için bizi hemen
+              arayın.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/iletisim"
+              <a
+                href="tel:+905331679997"
                 className="inline-flex items-center justify-center px-8 py-3.5 border border-transparent text-base font-semibold rounded-xl text-white bg-blue-600 hover:bg-blue-700 transition-all duration-200 shadow-lg shadow-blue-600/20 hover:shadow-xl hover:shadow-blue-600/30"
               >
-                İletişime Geçin
-              </Link>
+                <span className="mr-2">📞</span>
+                Hemen Ara: 0533 167 99 97
+              </a>
               <a
-                href="tel:+902121234567"
+                href="https://wa.me/905331679997"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-8 py-3.5 border-2 border-slate-200 text-base font-semibold rounded-xl text-slate-700 bg-white hover:bg-slate-50 hover:border-slate-300 transition-all duration-200"
               >
-                <span className="mr-2">📞</span>
-                Hemen Arayın
+                <span className="mr-2">💬</span>
+                WhatsApp
               </a>
             </div>
           </div>

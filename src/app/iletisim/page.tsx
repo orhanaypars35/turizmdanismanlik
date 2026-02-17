@@ -33,17 +33,14 @@ export default function IletisimPage() {
               <div className="flex-1">
                 <h3 className="font-semibold text-slate-900 mb-2">Telefon</h3>
                 <a
-                  href="tel:+905XXXXXXXXX"
-                  className="text-slate-600 hover:text-blue-600 transition-colors block mb-1"
+                  href="tel:+905331679997"
+                  className="text-slate-600 hover:text-blue-600 transition-colors block mb-1 font-medium"
                 >
-                  +90 5XX XXX XX XX
+                  0533 167 99 97
                 </a>
-                <a
-                  href="tel:+902XXXXXXXXX"
-                  className="text-slate-600 hover:text-blue-600 transition-colors block"
-                >
-                  +90 2XX XXX XX XX
-                </a>
+                <p className="text-sm text-slate-500 mt-1">
+                  Her gün 09:00 - 18:30
+                </p>
               </div>
             </div>
           </div>
@@ -57,16 +54,10 @@ export default function IletisimPage() {
               <div className="flex-1">
                 <h3 className="font-semibold text-slate-900 mb-2">E-posta</h3>
                 <a
-                  href="mailto:info@turizmdanismanlik.com"
-                  className="text-slate-600 hover:text-green-600 transition-colors block mb-1"
-                >
-                  info@turizmdanismanlik.com
-                </a>
-                <a
-                  href="mailto:destek@turizmdanismanlik.com"
+                  href="mailto:info@oyconsult.com"
                   className="text-slate-600 hover:text-green-600 transition-colors block"
                 >
-                  destek@turizmdanismanlik.com
+                  info@oyconsult.com
                 </a>
               </div>
             </div>
@@ -89,14 +80,14 @@ export default function IletisimPage() {
               <div className="flex-1">
                 <h3 className="font-semibold text-slate-900 mb-2">WhatsApp</h3>
                 <a
-                  href="https://wa.me/905XXXXXXXXX"
+                  href="https://wa.me/905331679997"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-600 hover:text-emerald-600 transition-colors block"
                 >
                   Hemen mesaj gönderin
                 </a>
-                <p className="text-sm text-slate-500 mt-1">7/24 Hızlı yanıt</p>
+                <p className="text-sm text-slate-600 mt-1">Hızlı yanıt</p>
               </div>
             </div>
           </div>
@@ -115,16 +106,16 @@ export default function IletisimPage() {
                   Ofis Adresimiz
                 </h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Örnek Mahallesi, Turizm Caddesi No: 123
+                  Donanmacı, Salah Birsel Sk. No:16/1
                   <br />
-                  Merkez / İstanbul
+                  35580 Karşıyaka/İzmir
                   <br />
-                  Türkiye 34XXX
+                  Türkiye
                 </p>
               </div>
             </div>
             <a
-              href="https://maps.google.com/?q=Örnek+Mahallesi+İstanbul"
+              href="https://www.google.com/maps?rlz=1C1MMCH_trTR1160TR1160&um=1&ie=UTF-8&fb=1&gl=tr&sa=X&geocode=KVuZPsys2bsUMRTvxCgzJirC&daddr=Donanmacı,+Salah+Birsel+Sk.+No:16/1,+35580+Karşıyaka/İzmir"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 mt-4 text-purple-600 hover:text-purple-700 font-medium"
@@ -160,16 +151,12 @@ export default function IletisimPage() {
                 </h3>
                 <div className="space-y-2 text-slate-600">
                   <div className="flex justify-between">
-                    <span className="font-medium">Pazartesi - Cuma:</span>
-                    <span>09:00 - 18:00</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="font-medium">Cumartesi:</span>
-                    <span>10:00 - 15:00</span>
+                    <span className="font-medium">Pazartesi - Cumartesi:</span>
+                    <span>09:00 - 18:30</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="font-medium">Pazar:</span>
-                    <span className="text-slate-500">Kapalı</span>
+                    <span className="text-slate-600">Kapalı</span>
                   </div>
                 </div>
               </div>
