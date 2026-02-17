@@ -62,14 +62,14 @@ export const metadata: Metadata = {
   authors: [{ name: "OY Consultant" }],
   creator: "OY Consultant",
   publisher: "OY Consultant",
-  metadataBase: new URL("https://turizmdanismanlik.vercel.app"),
+  metadataBase: new URL("https://turizmruhsat.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "tr_TR",
-    url: "https://turizmdanismanlik.vercel.app",
+    url: "https://turizmruhsat.com",
     title: "Turizm Ruhsat ve Belgesi Danışmanlık | OY Consultant İzmir",
     description:
       "İzmir'de turizm ruhsat belgesi, otel belgesi, restoran belgesi ve turizm işletme belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip hizmeti.",
