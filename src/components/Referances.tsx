@@ -4,6 +4,7 @@ import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowRight, ChevronLeft, ChevronRight, Star } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { useCallback } from "react";
 
 // Referans firmaları
@@ -239,14 +240,15 @@ export default function References() {
           <p className="text-slate-600 mb-6 font-medium">
             Başarı hikayelerimizi görmek ister misiniz?
           </p>
-          <button
+          <Link
+            href="/hizmetler"
             type="button"
             className="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-linear-to-r from-blue-600 to-emerald-600 hover:from-blue-700 hover:to-emerald-700 transition-all duration-200 shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
             aria-label="Tüm müşteri başarı hikayelerini ve referanslarımızı görüntüle"
           >
             Tüm Başarı Hikayelerini Görüntüle
             <ArrowRight className="ml-2 h-5 w-5" aria-hidden="true" />
-          </button>
+          </Link>
         </div>
       </div>
     </section>
