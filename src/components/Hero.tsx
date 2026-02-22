@@ -10,14 +10,14 @@ function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <div className="space-y-6 lg:space-y-8 text-center lg:text-left order-1">
             <div className="space-y-4">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight animate-fade-in-up">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
                 Turizmde Belgelendirme ve
                 <span className="block text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-emerald-600">
                   Ruhsat Süreçlerinde Yanınızdayız
                 </span>
               </h1>
 
-              <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed animate-fade-in-up animation-delay-200">
+              <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
                 Turizm İşletme Belgesi, Gastronomi Belgesi ve Otel
                 Ruhsatlandırma süreçlerinde T.C. Bakanlıkları nezdinde
                 profesyonel takip ve danışmanlık hizmeti sunuyoruz.
@@ -26,7 +26,7 @@ function Hero() {
 
             <div className="space-y-4">
               <ul className="space-y-3 text-left max-w-md mx-auto lg:mx-0">
-                <li className="flex items-center gap-3 text-slate-700 animate-fade-in-left animation-delay-400">
+                <li className="flex items-center gap-3 text-slate-700">
                   <div className="shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Check
                       className="h-4 w-4 text-emerald-600"
@@ -35,7 +35,7 @@ function Hero() {
                   </div>
                   <span className="font-medium">10+ Yıl Deneyim</span>
                 </li>
-                <li className="flex items-center gap-3 text-slate-700 animate-fade-in-left animation-delay-500">
+                <li className="flex items-center gap-3 text-slate-700">
                   <div className="shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Check
                       className="h-4 w-4 text-emerald-600"
@@ -46,7 +46,7 @@ function Hero() {
                     14 Kişilik Profesyonel Ekip
                   </span>
                 </li>
-                <li className="flex items-center gap-3 text-slate-700 animate-fade-in-left animation-delay-600">
+                <li className="flex items-center gap-3 text-slate-700">
                   <div className="shrink-0 w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
                     <Check
                       className="h-4 w-4 text-emerald-600"
@@ -60,7 +60,7 @@ function Hero() {
               </ul>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4 animate-fade-in-up animation-delay-700">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
               <Link
                 href="/hizmetler"
                 aria-label="Turizm danışmanlık hizmetlerimizi inceleyin"
@@ -91,10 +91,8 @@ function Hero() {
           </div>
 
           <div className="relative order-2">
-            <div className="relative w-full max-w-2xl mx-auto animate-fade-in-scale animation-delay-300">
-              <div className="absolute -inset-4 bg-linear-to-r from-blue-400 to-emerald-400 rounded-3xl opacity-20 blur-2xl"></div>
-
-              <div className="relative bg-white p-4 rounded-3xl shadow-2xl animate-float">
+            <div className="relative w-full max-w-2xl mx-auto">
+              <div className="relative bg-white p-3 rounded-2xl shadow-xl border border-slate-100">
                 <Image
                   src="/weareworking.avif"
                   alt="OY Consultant turizm danışmanlık ekibi - Turizm işletme belgesi ve ruhsatlandırma uzmanları ofiste çalışırken"
