@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://turizmruhsat.com/sitemap.xml
+Sitemap: https://oyconsultant.com/sitemap.xml
