@@ -4,6 +4,14 @@ import { Suspense } from "react";
 import Hero from "@/components/Hero";
 
 // Dynamic imports ile lazy loading
+const Videos = dynamic(() => import("@/components/Videos"), {
+  loading: () => (
+    <div className="py-24 flex items-center justify-center">
+      <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600" />
+    </div>
+  ),
+});
+
 const References = dynamic(() => import("@/components/Referances"), {
   loading: () => (
     <div className="py-24 flex items-center justify-center">
@@ -29,11 +37,11 @@ const organizationSchema = {
   logo: "https://turizmdanismanlik.vercel.app/icon.png",
   description:
     "Turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi ve restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip hizmeti.",
-  email: "info@oyconsult.com",
+  email: "ozancanyildirim@gmail.com",
   telephone: "+905331679997",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Donanmacı, Salah Birsel Sk. No:16/1",
+    streetAddress: "Bahçelievler Mahallesi, 1830 Sok. No.10 / B",
     addressLocality: "Karşıyaka",
     addressRegion: "İzmir",
     postalCode: "35580",
@@ -60,7 +68,7 @@ const localBusinessSchema = {
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Donanmacı, Salah Birsel Sk. No:16/1",
+    streetAddress: "Bahçelievler Mahallesi, 1830 Sok. No.10 / B",
     addressLocality: "Karşıyaka",
     addressRegion: "İzmir",
     postalCode: "35580",
@@ -134,6 +142,16 @@ export default function Home() {
       />
 
       <Hero />
+
+      <Suspense
+        fallback={
+          <div className="py-24 flex items-center justify-center">
+            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600" />
+          </div>
+        }
+      >
+        <Videos />
+      </Suspense>
 
       <Suspense
         fallback={

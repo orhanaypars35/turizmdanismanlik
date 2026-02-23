@@ -141,14 +141,14 @@ function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
                 <a
-                  href="https://www.google.com/maps?rlz=1C1MMCH_trTR1160TR1160&um=1&ie=UTF-8&fb=1&gl=tr&sa=X&geocode=KVuZPsys2bsUMRTvxCgzJirC&daddr=Donanmacı,+Salah+Birsel+Sk.+No:16/1,+35580+Karşıyaka/İzmir"
+                  href="https://www.google.com/maps/search/Bah%C3%A7elievler+Mahallesi+1830+Sok+No+10+B+Kar%C5%9F%C4%B1yaka+%C4%B0zmir"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-600 hover:text-blue-600 transition-colors text-sm"
                 >
-                  Donanmacı, Salah Birsel Sk. No:16/1,
+                  Bahçelievler Mahallesi, 1830 Sok. No.10 / B,
                   <br />
-                  35580 Karşıyaka/İzmir
+                  Karşıyaka / İzmir
                 </a>
               </li>
               <li className="flex items-start gap-3">
@@ -163,10 +163,10 @@ function Footer() {
               <li className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
                 <a
-                  href="mailto:info@oyconsult.com"
+                  href="mailto:ozancanyildirim@gmail.com"
                   className="text-slate-600 hover:text-blue-600 transition-colors text-sm"
                 >
-                  info@oyconsult.com
+                  ozancanyildirim@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">

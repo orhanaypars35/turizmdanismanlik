@@ -23,37 +23,70 @@ const references = [
 const reviews = [
   {
     id: 1,
-    author: "Serkan Vardar",
+    author: "Burak Günal",
     rating: 5,
-    date: "2 hafta önce",
-    text: "Şirketimizin Almanya fuar katılımı ve vize süreçlerinde OY Consult ile çalıştık. Kurumsal seyahat planlaması konusundaki uzmanlıkları sayesinde tüm süreci sorunsuz atlattık. Profesyonel ve çözüm odaklı yaklaşımları için teşekkürler.",
-    avatar: "SV",
+    date: "1 hafta önce",
+    text: "Turizm çalışmaları, danışmanlık, belgelendirme ve konsept oluşturma konularında danışmanlık hizmeti aldık; oldukça memnun kaldık. İzmir'de bünyelerinde bulunan dijital reklam ajansı sayesinde açtığımız oteli de başarıyla tanıttılar.",
+    avatar: "BG",
   },
   {
     id: 2,
-    author: "Melis Gürsoy",
+    author: "Yağmur Şengül",
     rating: 5,
-    date: "1 ay önce",
-    text: "İtalya turu ve Schengen vizesi başvurumuz için tercih ettik. Evrak takibinden otel rezervasyonlarına kadar her detayla titizlikle ilgilendiler. Yurt dışı tatil planlarında güvenebileceğiniz tecrübeli bir ekip.",
-    avatar: "MG",
+    date: "2 hafta önce",
+    text: "Hizmet süresince gösterdikleri ilgi, çok doğru bir seçim yaptığımı kanıtladı. İçtenlikle öneririm.",
+    avatar: "YŞ",
   },
   {
     id: 3,
-    author: "Koray Erkin",
+    author: "Aytaç Kara",
     rating: 5,
     date: "3 hafta önce",
-    text: "25 yıllık sektör tecrübeleri, sundukları hizmet kalitesinden belli oluyor. Hem uçak bileti temini hem de transfer hizmetlerinde çok hızlıydılar. Ailemle çıktığım Balkan turundan çok memnun kaldık.",
-    avatar: "KE",
+    text: "Turizm danışmanlığı, belgelendirme ve turizm ruhsatı konularında danışmanlık yapıyorlar. Tavsiye ederim.",
+    avatar: "AK",
   },
   {
     id: 4,
-    author: "Elif Soyer",
+    author: "Özüm Gültepe",
     rating: 5,
-    date: "5 gün önce",
-    text: "Yurt içi ve yurt dışı kültür turlarında vazgeçilmez adresimiz. Özellikle rehberlik hizmetleri ve konaklama seçimleri harikaydı. Turizm danışmanlığı ve organizasyon konusunda beklentimizin çok üzerindeler.",
-    avatar: "ES",
+    date: "1 ay önce",
+    text: "Markam için en iyi danışmanlık hizmetini sunan yer. Şiddetle öneririm.",
+    avatar: "ÖG",
+  },
+  {
+    id: 5,
+    author: "Naim Ege",
+    rating: 5,
+    date: "1 ay önce",
+    text: "Çok profesyonel ve ilgili bir işletme.",
+    avatar: "NE",
+  },
+  {
+    id: 6,
+    author: "Dilara Kılıç",
+    rating: 5,
+    date: "2 ay önce",
+    text: "Çok ilgili ve başarılı bir işletme. ⭐️",
+    avatar: "DK",
+  },
+  {
+    id: 7,
+    author: "Ruken Bedirhanoğlu",
+    rating: 5,
+    date: "2 ay önce",
+    text: "Güncel mevzuat hakkında çok bilgililer. Birebir tavsiye ederim.",
+    avatar: "RB",
+  },
+  {
+    id: 8,
+    author: "Muhammet Salih Başaran",
+    rating: 5,
+    date: "3 ay önce",
+    text: "Belgelendirme ve danışmanlık işlerinde genç ve dinamik bir ekip. Takipçilikleri yerinde, tavsiye ederim.",
+    avatar: "MB",
   },
 ];
+
 
 export default function References() {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
@@ -109,9 +142,8 @@ export default function References() {
                       loading="lazy"
                       quality={75}
                       sizes="96px"
-                      className={`object-contain max-w-full max-h-full ${
-                        reference.id === 5 ? "scale-150" : ""
-                      }`}
+                      className={`object-contain max-w-full max-h-full ${reference.id === 5 ? "scale-150" : ""
+                        }`}
                     />
                   </div>
                   {/* Company Name */}

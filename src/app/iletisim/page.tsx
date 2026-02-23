@@ -54,10 +54,10 @@ export default function IletisimPage() {
               <div className="flex-1">
                 <h3 className="font-semibold text-slate-900 mb-2">E-posta</h3>
                 <a
-                  href="mailto:info@oyconsult.com"
+                  href="mailto:ozancanyildirim@gmail.com"
                   className="text-slate-600 hover:text-green-600 transition-colors block"
                 >
-                  info@oyconsult.com
+                  ozancanyildirim@gmail.com
                 </a>
               </div>
             </div>
@@ -106,16 +106,16 @@ export default function IletisimPage() {
                   Ofis Adresimiz
                 </h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Donanmacı, Salah Birsel Sk. No:16/1
+                  Bahçelievler Mahallesi, 1830 Sok. No.10 / B
                   <br />
-                  35580 Karşıyaka/İzmir
+                  Karşıyaka / İzmir
                   <br />
                   Türkiye
                 </p>
               </div>
             </div>
             <a
-              href="https://www.google.com/maps?rlz=1C1MMCH_trTR1160TR1160&um=1&ie=UTF-8&fb=1&gl=tr&sa=X&geocode=KVuZPsys2bsUMRTvxCgzJirC&daddr=Donanmacı,+Salah+Birsel+Sk.+No:16/1,+35580+Karşıyaka/İzmir"
+              href="https://www.google.com/maps/search/Bah%C3%A7elievler+Mahallesi+1830+Sok+No+10+B+Kar%C5%9F%C4%B1yaka+%C4%B0zmir"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 mt-4 text-purple-600 hover:text-purple-700 font-medium"
