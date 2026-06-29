@@ -69,12 +69,13 @@ function Navbar() {
           {/* Mobile Logo - Left Side */}
           <div className="lg:hidden flex items-center flex-1">
             <Image
-              src="/icon.png"
+              src="/optimized/images/icons/logo.webp"
               alt="OY Consultant - Turizm Danışmanlık Firması Logosu"
               width={40}
               height={40}
               sizes="40px"
               priority
+              unoptimized
               className="h-10 w-10"
             />
             <span className="text-md font-bold text-slate-900">

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "OY Consultant | Turizm Ruhsat ve Belgesi Danışmanlık İzmir",
+    name: "Turizm Ruhsat ve Belgesi Danışmanlık | OY Consultant  ",
     short_name: "OY Consultant",
     description:
       "İzmir'de turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi, restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip.",

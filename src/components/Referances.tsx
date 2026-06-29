@@ -9,14 +9,14 @@ import { useCallback } from "react";
 
 // Referans firmaları
 const references = [
-  { id: 1, name: "Hilton Hotels", logo: "/hilton-logo.webp" },
-  { id: 2, name: "Rixos Hotels", logo: "/rixos-logo.webp" },
-  { id: 3, name: "Divan Hotels", logo: "/divan-logo.webp" },
-  { id: 4, name: "Sheraton Hotels", logo: "/sheraton-logo.webp" },
-  { id: 5, name: "Dedeman Hotels", logo: "/dedeman-logo.webp" },
-  { id: 6, name: "Ramada Hotels", logo: "/ramada-logo.webp" },
-  { id: 7, name: "Titanic Hotels", logo: "/titanic-hotel-logo.webp" },
-  { id: 8, name: "Anemon Hotels", logo: "/anemon-logo.webp" },
+  { id: 1, name: "Hilton Hotels", logo: "/optimized/images/gallery/hilton-logo.webp" },
+  { id: 2, name: "Rixos Hotels", logo: "/optimized/images/gallery/rixos-logo.webp" },
+  { id: 3, name: "Divan Hotels", logo: "/optimized/images/gallery/divan-logo.webp" },
+  { id: 4, name: "Sheraton Hotels", logo: "/optimized/images/gallery/sheraton-logo.webp" },
+  { id: 5, name: "Dedeman Hotels", logo: "/optimized/images/gallery/dedeman-logo.webp" },
+  { id: 6, name: "Ramada Hotels", logo: "/optimized/images/gallery/ramada-logo.webp" },
+  { id: 7, name: "Titanic Hotels", logo: "/optimized/images/gallery/titanic-hotel-logo.webp" },
+  { id: 8, name: "Anemon Hotels", logo: "/optimized/images/gallery/anemon-logo.webp" },
 ];
 
 // Google yorumları
@@ -140,7 +140,8 @@ export default function References() {
                       width={96}
                       height={96}
                       loading="lazy"
-                      quality={75}
+                      quality={70}
+                      unoptimized
                       sizes="96px"
                       className={`object-contain max-w-full max-h-full ${reference.id === 5 ? "scale-150" : ""
                         }`}

@@ -94,12 +94,12 @@ function Hero() {
             <div className="relative w-full max-w-2xl mx-auto">
               <div className="relative bg-white p-3 rounded-2xl shadow-xl border border-slate-100">
                 <Image
-                  src="/weareworking.avif"
+                  src="/optimized/images/hero/weareworking.avif"
                   alt="OY Consultant turizm danışmanlık ekibi - Turizm işletme belgesi ve ruhsatlandırma uzmanları ofiste çalışırken"
                   width={800}
                   height={800}
                   priority
-                  quality={85}
+                  quality={70}
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px"
                   className="w-full h-auto rounded-2xl"
                 />
