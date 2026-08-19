@@ -29,16 +29,22 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Turizm Ruhsat ve Belgesi Danışmanlık | OY Consultant İzmir",
+    default:
+      "Turizm Ruhsatı, TÜRSAB Belgesi ve İşletme Belgesi | OY Consultant İzmir",
     template: "%s | OY Consultant",
   },
   description:
-    "İzmir'de turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi, restoran belgesi ve gastronomi turizm belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip. 10+ yıl deneyim, Karşıyaka/İzmir ofis.",
+    "İzmir'de turizm ruhsatı, turizm lisansı, turizm işletme belgesi, TÜRSAB belgesi, sürdürülebilir turizm belgesi ve bakanlık ruhsatı danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip. 10+ yıl deneyim, Karşıyaka/İzmir ofis.",
   keywords: [
     "turizm ruhsat",
     "turizm ruhsat belgesi",
+    "turizm ruhsatı izmir",
     "turizm belgesi",
     "turizm işletme belgesi",
+    "turizm lisansı",
+    "bakanlık ruhsatı izmir",
+    "TÜRSAB belgesi",
+    "sürdürülebilir turizm belgesi",
     "otel belgesi",
     "otel ruhsatı",
     "restoran belgesi",
@@ -59,6 +65,7 @@ export const metadata: Metadata = {
     "restoran açma belgesi",
     "karşıyaka turizm danışmanlık",
     "izmir turizm belgesi",
+    "İzmir İl Kültür ve Turizm Müdürlüğü",
   ],
   authors: [{ name: "OY Consultant" }],
   creator: "OY Consultant",
@@ -71,16 +78,17 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: "https://oyconsultant.com",
-    title: "Turizm Ruhsat ve Belgesi Danışmanlık | OY Consultant İzmir",
+    title:
+      "Turizm Ruhsatı, TÜRSAB Belgesi ve İşletme Belgesi | OY Consultant İzmir",
     description:
-      "İzmir'de turizm ruhsat belgesi, otel belgesi, restoran belgesi ve turizm işletme belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip hizmeti.",
+      "İzmir'de turizm ruhsatı, turizm lisansı, TÜRSAB belgesi, sürdürülebilir turizm belgesi ve bakanlık ruhsatı danışmanlığı.",
     siteName: "OY Consultant Turizm Danışmanlık",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Turizm Ruhsat ve Belgesi Danışmanlık | OY Consultant İzmir",
+    title: "Turizm Ruhsatı ve TÜRSAB Belgesi Danışmanlık | OY Consultant İzmir",
     description:
-      "İzmir'de turizm ruhsat belgesi, otel belgesi, restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip.",
+      "İzmir'de turizm ruhsatı, turizm lisansı, TÜRSAB belgesi ve bakanlık ruhsatı danışmanlığı. Karşıyaka ofisinden profesyonel takip.",
   },
   robots: {
     index: true,

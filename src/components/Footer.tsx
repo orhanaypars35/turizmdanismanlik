@@ -127,7 +127,23 @@ function Footer() {
                   href="/hizmetler/seyahat-acentasi-belgesi"
                   className="text-slate-600 hover:text-blue-600 transition-colors text-sm"
                 >
-                  Seyahat Acentası Belgesi
+                  TÜRSAB / Seyahat Acentası Belgesi
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/turizm-ruhsati-izmir"
+                  className="text-slate-600 hover:text-blue-600 transition-colors text-sm"
+                >
+                  Turizm Ruhsatı İzmir
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/surdurulebilir-turizm-belgesi"
+                  className="text-slate-600 hover:text-blue-600 transition-colors text-sm"
+                >
+                  Sürdürülebilir Turizm Belgesi
                 </Link>
               </li>
             </ul>

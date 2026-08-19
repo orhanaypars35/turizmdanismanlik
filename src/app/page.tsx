@@ -33,8 +33,8 @@ const organizationSchema = {
   "@type": "Organization",
   name: "OY Consultant Turizm Danışmanlık",
   alternateName: "OY Consultant",
-  url: "https://turizmdanismanlik.vercel.app",
-  logo: "https://turizmdanismanlik.vercel.app/icon.png",
+  url: "https://oyconsultant.com",
+  logo: "https://oyconsultant.com/icon.png",
   description:
     "Turizm ruhsat belgesi, turizm işletme belgesi, otel belgesi ve restoran belgesi danışmanlığı. T.C. Kültür ve Turizm Bakanlığı nezdinde profesyonel takip hizmeti.",
   email: "ozancanyildirim@gmail.com",
@@ -61,9 +61,9 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "OY Consultant Turizm Danışmanlık",
-  image: "https://turizmdanismanlik.vercel.app/weareworking.avif",
-  "@id": "https://turizmdanismanlik.vercel.app",
-  url: "https://turizmdanismanlik.vercel.app",
+  image: "https://oyconsultant.com/icon.png",
+  "@id": "https://oyconsultant.com",
+  url: "https://oyconsultant.com",
   telephone: "+905331679997",
   priceRange: "$$",
   address: {
@@ -108,6 +108,10 @@ const localBusinessSchema = {
   slogan: "Turizmde Belgelendirme ve Ruhsat Süreçlerinde Yanınızdayız",
   knowsAbout: [
     "Turizm Ruhsat Belgesi",
+    "Turizm Ruhsatı İzmir",
+    "Turizm Lisansı",
+    "Bakanlık Ruhsatı İzmir",
+    "TÜRSAB Belgesi",
     "Turizm İşletme Belgesi",
     "Otel Belgesi",
     "Restoran Belgesi",
@@ -119,6 +123,7 @@ const localBusinessSchema = {
     "Deniz Turizmi Belgesi",
     "Konaklama Tesisi Belgesi",
     "Lokanta Turizm Belgesi",
+    "Sürdürülebilir Turizm Belgesi",
     "Sürdürülebilir Turizm Sertifikası",
   ],
 };

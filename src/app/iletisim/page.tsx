@@ -2,9 +2,10 @@ import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "İletişim | Turizm Danışmanlık",
+  title: "İletişim | Turizm Ruhsatı ve TÜRSAB Belgesi Danışmanlığı İzmir",
   description:
-    "Turizm belgelendirme ve danışmanlık hizmetleri için bizimle iletişime geçin.",
+    "İzmir Karşıyaka'da turizm ruhsatı, turizm lisansı, TÜRSAB belgesi ve bakanlık ruhsatı danışmanlığı. 0533 167 99 97.",
+  alternates: { canonical: "/iletisim" },
 };
 
 export default function IletisimPage() {

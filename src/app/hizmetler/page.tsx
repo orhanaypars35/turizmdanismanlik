@@ -20,9 +20,17 @@ import Link from "next/link";
 import { HIZMETLER } from "@/lib/hizmetler";
 
 export const metadata: Metadata = {
-  title: "Hizmetlerimiz | OY Consultant",
+  title: "Hizmetler | Turizm Ruhsatı, TÜRSAB ve İşletme Belgesi İzmir",
   description:
-    "Turizm belgesi danışmanlığı, turizm işletme belgesi, gastronomi belgesi, seyahat acentası belgesi ve daha fazlası. OY Consultant ile tüm turizm belgesi süreçlerinizi kolaylaştırın.",
+    "İzmir'de turizm ruhsatı, turizm lisansı, turizm işletme belgesi, TÜRSAB belgesi, sürdürülebilir turizm belgesi ve bakanlık ruhsatı danışmanlığı.",
+  keywords: [
+    "turizm ruhsatı izmir",
+    "TÜRSAB belgesi",
+    "turizm lisansı",
+    "turizm işletme belgesi",
+    "sürdürülebilir turizm belgesi",
+    "bakanlık ruhsatı izmir",
+  ],
   alternates: {
     canonical: "/hizmetler",
   },

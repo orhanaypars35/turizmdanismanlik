@@ -153,6 +153,68 @@ const faqs: FAQItem[] = [
       </>
     ),
   },
+  {
+    id: 7,
+    question: "TÜRSAB belgesi nedir ve İzmir'de nasıl alınır?",
+    schemaAnswer:
+      "TÜRSAB belgesi, seyahat acentası olarak yasal tur ve rezervasyon satışı için Türkiye Seyahat Acentaları Birliği üyeliği ile Kültür ve Turizm Bakanlığı işletme belgesidir. OY Consultant İzmir'de unvan, teminat ve başvuru sürecini yönetir.",
+    answer: (
+      <>
+        TÜRSAB belgesi, ticari tur ve rezervasyon satışı için zorunludur. Süreç
+        şirket kuruluşu, unvan, ofis-personel şartları, teminat ve Bakanlık
+        işletme belgesi adımlarından oluşur.{" "}
+        <span className="font-semibold">OY Consultant</span> İzmir&apos;de
+        sıfırdan kuruluş veya hazır acenta devrini planlar.
+        <br />
+        <Link
+          href="/blog/tursab-belgesi"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          TÜRSAB belgesi rehberini okuyun →
+        </Link>
+      </>
+    ),
+  },
+  {
+    id: 8,
+    question: "Turizm ruhsatı İzmir ile turizm lisansı aynı belge midir?",
+    schemaAnswer:
+      "Turizm ruhsatı İzmir ve turizm lisansı günlük dilde Kültür ve Turizm Bakanlığı Turizm İşletme Belgesi'ni ifade eder. Belediye işyeri açma ruhsatı ise ayrı bir belgedir. OY Consultant her iki süreci birlikte planlar.",
+    answer: (
+      <>
+        Turizm ruhsatı İzmir ve turizm lisansı, resmi adı Turizm İşletme Belgesi
+        olan Bakanlık belgesini tarif eder. Belediye işyeri açma ruhsatı
+        ayrıdır; ikisi birbirinin yerine geçmez.
+        <br />
+        <Link
+          href="/blog/turizm-ruhsati-izmir"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          Turizm ruhsatı İzmir rehberini inceleyin →
+        </Link>
+      </>
+    ),
+  },
+  {
+    id: 9,
+    question: "Sürdürülebilir turizm belgesi 2026'da zorunlu mu?",
+    schemaAnswer:
+      "Evet. Sürdürülebilir turizm belgesi (TGA-GSTC programı) konaklama tesislerinde kademeli olarak zorunludur ve Turizm İşletme Belgesi süreçleriyle entegredir. OY Consultant 3 aşamalı denetim hazırlığını yönetir.",
+    answer: (
+      <>
+        2026 itibarıyla konaklama tesislerinde sürdürülebilir turizm belgesi
+        kademeli olarak zorunludur. 1., 2. ve 3. aşama bağımsız denetimle
+        doğrulanır; belgesizlik işletme belgesi yenilemesini riske atar.
+        <br />
+        <Link
+          href="/blog/surdurulebilir-turizm-belgesi"
+          className="text-blue-600 hover:text-blue-800 hover:underline font-medium mt-3 inline-flex items-center gap-1 transition-colors"
+        >
+          Sürdürülebilir turizm belgesi aşamalarını görün →
+        </Link>
+      </>
+    ),
+  },
 ];
 
 export default function FavQ() {
@@ -251,7 +313,7 @@ export default function FavQ() {
                 <div
                   className={`overflow-hidden transition-all duration-300 ease-in-out ${
                     openId === faq.id
-                      ? "max-h-96 opacity-100"
+                      ? "max-h-[32rem] opacity-100"
                       : "max-h-0 opacity-0"
                   }`}
                 >
