@@ -3,6 +3,7 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import SavraNote from "@/components/SavraNote";
 
 function Footer() {
   const currentYear = new Date().getFullYear();
@@ -226,6 +227,10 @@ function Footer() {
               </Link>
             </div>
           </div>
+          <SavraNote
+            className="mt-4 text-slate-600 text-sm max-md:max-w-72"
+            linkClassName="underline underline-offset-4 hover:text-blue-600 transition-colors"
+          />
         </div>
       </div>
     </footer>
